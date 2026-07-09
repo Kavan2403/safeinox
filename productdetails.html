@@ -1,553 +1,502 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>SafeInox</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="SafeInox" name="keywords" />
-    <meta content="SafeInox" name="description" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Technical Data | SafeInox Fire Safety Equipment</title>
+<meta name="description" content="Review technical specifications for SafeInox fire pumps, sprinklers, valves, hose reels, hose boxes and fire hose pipes.">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="icon" href="img/safe inox logo.png">
+<script src="./support.js"></script>
+<script defer src="./js/luxury.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/luxury.css">
+<style>
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;background:#f4f1ea;color:#17181a;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit}
+::selection{background:#ff4d00;color:#fff}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes vRise{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</helmet>
 
-    <!-- Favicon -->
-    <link href="img/safe inox logo.png" rel="icon" />
+<!-- scroll progress -->
+<div style="position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:rgba(23,24,26,.08)">
+  <div ref="{{ progressRef }}" style="height:100%;background:linear-gradient(90deg,#ff4d00,#ff9a00);transform:scaleX(0);transform-origin:left"></div>
+</div>
+<!-- grain -->
+<div style="position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.045;background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%22.9%22 numOctaves=%222%22/></filter><rect width=%22160%22 height=%22160%22 filter=%22url(%23n)%22/></svg>')"></div>
 
-    <!-- Google Font -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Raleway:200,300,400,500,600,700,800,900&display=swap"
-      rel="stylesheet"
-    />
+<!-- nav -->
+<div class="site-nav" style="position:fixed;top:2px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 56px;background:rgba(244,241,234,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(23,24,26,.08)">
+  <a class="site-brand" href="index.html" style="display:flex;align-items:baseline;gap:12px">
+    <span style="font-weight:900;font-stretch:125%;font-size:22px;letter-spacing:.02em">SAFE<span style="color:#ff4d00">INOX</span></span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.28em;color:rgba(23,24,26,.45)">FIRE &amp; SAFETY</span>
+  </a>
+  <div class="site-nav-links" style="display:flex;align-items:center;gap:36px;font-size:13.5px;font-weight:600;letter-spacing:.04em">
+    <a href="index.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">HOME</a>
+    <a href="portfolio.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">PRODUCTS</a>
+    <a href="manufacturing.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">MANUFACTURING</a>
+    <a href="about.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">ABOUT</a>
+    <a href="contact.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">CONTACT</a>
+    <a href="contact.html" style="background:#17181a;color:#f4f1ea;padding:12px 24px;font-weight:700;font-size:12.5px;letter-spacing:.1em;transition:all .3s" style-hover="background:#ff4d00;color:#fff">GET A QUOTE</a>
+  </div>
+</div>
 
-    <!-- Libraries CSS -->
-    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
+<!-- ============ HERO ============ -->
+<div id="top" data-screen-label="Technical hero" style="position:relative;overflow:hidden;padding:170px 56px 60px;border-bottom:1px solid rgba(23,24,26,.12)">
+  <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(23,24,26,.045) 0 1px,transparent 1px 160px);pointer-events:none"></div>
+  <div style="position:relative;display:flex;flex-direction:column;gap:26px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em;animation:fadeIn 1s .2s both">DATASHEETS — FIRE PUMP &amp; ACCESSORY TECHNICAL DETAILS</div>
+    <div role="heading" aria-level="1" style="font-weight:900;font-stretch:125%;font-size:clamp(52px,6.4vw,100px);line-height:.94;letter-spacing:-.01em;text-transform:uppercase">
+      <div style="overflow:hidden;padding-bottom:.06em"><div style="animation:lineUp 1s .15s cubic-bezier(.2,.8,.2,1) both">Every number,</div></div>
+      <div style="overflow:hidden;padding-bottom:.08em"><div style="animation:lineUp 1s .3s cubic-bezier(.2,.8,.2,1) both">on <span style="background:linear-gradient(100deg,#ff4d00 20%,#ff9a00 80%);-webkit-background-clip:text;background-clip:text;color:transparent">record.</span></div></div>
+    </div>
+    <div style="display:flex;gap:12px;flex-wrap:wrap;animation:fadeIn 1s .6s both">
+      <a href="#cc-pump" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">CLOSE COUPLE PUMP</a>
+      <a href="#lb-pump" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">LONG BARREL PUMP</a>
+      <a href="#diesel" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">DIESEL DRIVEN</a>
+      <a href="#sprinklers" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">SPRINKLERS</a>
+      <a href="#valves" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">BALL VALVES</a>
+      <a href="#hosereel" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">HOSE REELS</a>
+      <a href="#hosebox" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">HOSE BOXES</a>
+      <a href="#hosepipe" style="border:1px solid rgba(23,24,26,.3);padding:11px 20px;font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">HOSE &amp; BRANCH PIPES</a>
+    </div>
+  </div>
+</div>
 
-    <!-- Main Stylesheet -->
-    <link href="css/style.css" rel="stylesheet" />
-  </head>
+<!-- ============ CLOSE COUPLE ============ -->
+<div id="cc-pump" data-screen-label="Close couple datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:70px">
+  <span id="Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:12px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">FP—01</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Close Couple Centrifugal Monoblock Fire Pumps</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:40px">
+    <span style="background:#17181a;color:#f4f1ea;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;padding:8px 16px">MODEL SIFPISW-50-250A</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:280px 1fr 1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <div style="background:#fff;display:flex;align-items:center;justify-content:center;padding:24px">
+      <img src="img/closecouplefirepump.jpeg" alt="Close couple centrifugal monoblock fire pump" style="max-width:100%;max-height:280px;mix-blend-mode:multiply;filter:contrast(1.05)">
+    </div>
+    <div style="background:#f4f1ea;padding:28px 30px;animation:vRise .9s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">PUMP</div>
+      <sc-for list="{{ ccPump }}" as="r" hint-placeholder-count="8">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#f4f1ea;padding:28px 30px;animation:vRise .9s .08s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">MATERIAL</div>
+      <sc-for list="{{ pumpMaterial }}" as="r" hint-placeholder-count="6">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#f4f1ea;padding:28px 30px;animation:vRise .9s .16s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">DRIVE ENGINE</div>
+      <sc-for list="{{ ccEngine }}" as="r" hint-placeholder-count="8">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
 
-  <body>
-    <!-- Nav Start -->
-    <div id="nav">
-      <div class="container-fluid">
-        <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-          <a href="index.html" class="navbar-brand">
-            <img src="img/safe inox logo.png" alt="Logo" />
-          </a>
-          <button
-            type="button"
-            class="navbar-toggler"
-            data-toggle="collapse"
-            data-target="#navbarCollapse"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
+<!-- ============ LONG BARREL ============ -->
+<div id="lb-pump" data-screen-label="Long barrel datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);background:#fff;scroll-margin-top:70px">
+  <span id="Long-Barrel-Centrifugal-Monoblock-Fire-Pumps" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:12px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">FP—02</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Long Barrel Centrifugal Monoblock Fire Pumps</span>
+  </div>
+  <div style="display:flex;align-items:center;gap:14px;margin-bottom:40px">
+    <span style="background:#17181a;color:#f4f1ea;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;padding:8px 16px">MODEL SIFPIS-100-65-250A</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:280px 1fr 1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <div style="background:#fff;display:flex;align-items:center;justify-content:center;padding:24px">
+      <img src="img/longbarrelfirepump.jpeg" alt="Long barrel centrifugal monoblock fire pump" style="max-width:100%;max-height:280px;mix-blend-mode:multiply;filter:contrast(1.05)">
+    </div>
+    <div style="background:#fff;padding:28px 30px;animation:vRise .9s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">PUMP</div>
+      <sc-for list="{{ lbPump }}" as="r" hint-placeholder-count="9">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#fff;padding:28px 30px;animation:vRise .9s .08s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">MATERIAL</div>
+      <sc-for list="{{ pumpMaterial }}" as="r" hint-placeholder-count="6">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#fff;padding:28px 30px;animation:vRise .9s .16s both;animation-timeline:view();animation-range:entry 0% entry 40%">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">DRIVE ENGINE</div>
+      <sc-for list="{{ lbEngine }}" as="r" hint-placeholder-count="8">
+        <div style="display:flex;justify-content:space-between;gap:14px;padding:9px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
 
-          <div
-            class="collapse navbar-collapse justify-content-between"
-            id="navbarCollapse"
-          >
-            <div class="navbar-nav ml-auto">
-              <a href="index.html" class="nav-item nav-link">Home</a>
-              <a href="about.html" class="nav-item nav-link">About</a>
-              <div class="nav-item dropdown ">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Fire Pumps</a
-                >
-              <div class="dropdown-menu">
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/closecouplefirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Centrifugal Monoblock Pumps</a>
-                <a href="productdetails.html#Diesel-Engine-Driven-Fire-Pumps" class="dropdown-item"><img
-                  src="img/dieselEnginedrivenfirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Diesel Engine driven Pumps
-              </a>
-                
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/multistagepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Multistage Pump</a>
-                
-              </div>
-            </div>
-            <div class="nav-item dropdown">
-              <a
-                href="#"
-                class="nav-link dropdown-toggle"
-                data-toggle="dropdown"
-                >Fire Accessories</a
-              >
-            <div class="dropdown-menu">
-              <a href="productdetails.html#Fire-Sprinklers" class="dropdown-item"><img
-                src="img/FireSprinkler.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Fire Sprinklers</a>
+<!-- ============ DIESEL ============ -->
+<div id="diesel" data-screen-label="Diesel datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:70px">
+  <span id="Diesel-Engine-Driven-Fire-Pumps" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">FP—05</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Diesel Engine Driven Fire Pumps</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start">
+    <div style="position:sticky;top:120px;display:flex;align-items:center;justify-content:center;padding:32px;border:1px dashed rgba(23,24,26,.2)">
+      <img src="img/dieselEnginedrivenfirepump.jpeg" alt="Diesel engine driven fire pump" style="max-width:100%;max-height:320px;mix-blend-mode:multiply;filter:contrast(1.05)">
+    </div>
+    <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.15)">
+      <sc-for list="{{ dieselPoints }}" as="pt" hint-placeholder-count="11">
+        <div style="display:flex;gap:20px;padding:16px 4px;border-bottom:1px solid rgba(23,24,26,.12);animation:vRise .7s both;animation-timeline:view();animation-range:entry 0% entry 30%">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;flex:none;width:24px;padding-top:3px">{{ pt.n }}</span>
+          <span style="font-size:14.5px;line-height:1.65;color:rgba(23,24,26,.75)">{{ pt.t }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
 
-             
-
-              <a href="productdetails.html#Ball-Valves" class="dropdown-item"><img
-                src="img/qinnvalves.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Valves</a>
-              
-              <a href="productdetails.html#hose-pipe" class="dropdown-item"><img
-                src="img/hosepipe.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Pipes</a>
-
-              <a href="productdetails.html#hose-reels" class="dropdown-item"><img
-                src="img/hosereels.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Reels</a>
-              
-            </div>
-          </div>
-
-
-              <a href="portfolio.html" class="nav-item nav-link">Products</a>
-              <a href="productdetails.html" class="nav-item nav-link active"
-                >Product Detail</a
-              >
-              <div class="nav-item dropdown">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Pages</a
-                >
-                <div class="dropdown-menu">
-                  <a href="manufacturing.html" class="dropdown-item">Manufacturing Facilities</a>
-                  <a href="team.html" class="dropdown-item">Team Members</a>
-                  
-                  <a href="client.html" class="dropdown-item">Clients</a>
-                  
-                </div>
-              </div>
-              <a href="contact.html" class="nav-item nav-link">Contact</a>
-            </div>
-          </div>
-        </nav>
+<!-- ============ SPRINKLERS ============ -->
+<div id="sprinklers" data-screen-label="Sprinkler datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);background:#fff;scroll-margin-top:70px">
+  <span id="Fire-Sprinklers" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">AC—01</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Fire Sprinklers</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <div style="background:#fff;padding:32px 34px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">DESCRIPTION</div>
+      <div style="display:flex;flex-direction:column;gap:14px;font-size:14.5px;line-height:1.7;color:rgba(23,24,26,.75)">
+        <span>Designed for use in commercial occupancies such as banks, hotels, malls, factories, refineries and chemical plants.</span>
+        <span>Discharge a hemispherical water spray pattern in the area beneath the sprinkler, using a small frame and narrow-profile bulb.</span>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;margin-top:26px;padding:22px;border:1px dashed rgba(23,24,26,.2)">
+        <img src="img/FireSprinkler.jpeg" alt="Fire sprinklers" style="max-width:100%;max-height:210px;mix-blend-mode:multiply;filter:contrast(1.05)">
       </div>
     </div>
-    <!-- Nav End -->
-
-    <!-- About Start-->
-    <div class="about mt-100">
-      <div class="container">
-        <div class="section-header">
-          <h2>FIRE PUMP TECHNICAL DETAILS</h2>
-        </div>
-        <div id="Close-Couple-Centrifugal-Monoblock-Fire-Pumps">
-          <h1 class="about_title">Close Couple Centrifugal Monoblock Fire Pumps</h1>
-
-
-            <div class="row">
-              <div class="col-md-6">
-                <p><h2>Model: SIFPISW-50-250A</h2>
-                  Structure: End suction pump<br>
-                  Inlet Diameter: DN50 Flange<br>
-                  Outlet Diameter: DN50 Flange<br>
-                  Pressure rating for connection: PN16<br>  
-                  Flow: 10.8m3/h (180 LPM)<br>
-                  Head: 80m<br>
-                  Speed: 2900rpm<br>
-                  NPSHr: 2.3m<br>
-              </div>
-              
-              <div class="col-md-6">
-                <h2>MATERIAL</h2>
-Pump Case: Cast iron<br>
-Pump Body<br>
-Inlet: Cast iron<br>
-Outlet: Cast iron<br>
-Shaft: Stainless steel<br>
-Bearing: Bearing steel<br>
-Base: Carbon steel<br><br>
-<h2>DRIVE ENGINE</h2>
-Type: Asynchronous Motor<br>
-Power: 7.5kW<br>
-Rated Current: 14.4A<br>
-Speed: 2900rpm<br>
-Voltage: 380V~440V<br>
-Frequency: 50Hz<br>
-Insulation class: F<br>
-Protection Degree: IP55<br>
-              </div>
-            </div>
-          <div class="row">
-            <h2>Technical Details</h2>
-<img src="img/closecoupletechnical.jpg" class="img-fluid"
-alt="Portfolio"/>
+    <div style="background:#fff;padding:32px 34px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">FEATURES &amp; LISTINGS</div>
+      <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.12)">
+        <sc-for list="{{ sprinklerPoints }}" as="pt" hint-placeholder-count="4">
+          <div style="display:flex;gap:18px;padding:15px 4px;border-bottom:1px solid rgba(23,24,26,.12)">
+            <span style="color:#ff4d00;flex:none">✷</span>
+            <span style="font-size:14px;line-height:1.65;color:rgba(23,24,26,.75)">{{ pt }}</span>
           </div>
-        </div>
-        <br /><br /><br />
-        <div id="Long-Barrel-Centrifugal-Monoblock-Fire-Pumps">
-          <h1 class="about_title">Long Barrel Centrifugal Monoblock Fire Pumps</h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              <p><h2>Model: SIFPIS-100-65-250A</h2><br>
-                Structure: End suction pump<br>
-                Inlet Diameter: DN100 Flange<br>
-                Outlet Diameter: DN65 Flange<br>
-                Pressure rating for connection: PN16<br>
-                Impeller Diameter: 251mm Flow:<br>
-                72m3/h (1200 LPM)<br>
-                Head: 80m<br>
-                Speed: 2900rpm<br>
-                NPSHr: 4.4m<br>
-            </div>
-            
-            <div class="col-md-6">
-              <h2>MATERIAL</h2>
-Pump Case: Cast iron<br>
-Pump Body<br>
-Inlet: Cast iron<br>
-Outlet: Cast iron<br>
-Shaft: Stainless steel<br>
-Bearing: Bearing steel<br>
-Base: Carbon steel<br><br>
-<h2>DRIVE ENGINE</h2>
-Type: Asynchronous Motor<br>
-Power: 37kW<br>
-Rated Current: 67.4A<br>
-Speed: 2900rpm<br>
-Voltage: 380V~440V<br>
-Frequency: 50Hz<br>
-Insulation class: F<br>
-Protection Degree: IP55<br>
-            </div>
-          </div>
-        <div class="row">
-          <h2>Technical Details</h2>
-<img src="img/closecoupletechnical.jpg" class="img-fluid"
-alt="Portfolio"/>
-        </div>
-        </div>
-        <br /><br /><br />
-        <div id="Diesel-Engine-Driven-Fire-Pumps">
-          <h1 class="about_title">Diesel Engine Driven Fire Pumps</h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              <ul> 
-                <li>Installations of these pumps would ensure the safety of human life, buildings, and expensive equipment and plants. Safeinox fire pump set shall be used only where a positive suction is provided.</li>
-                <li>Diesel engine as well as electric motor driven pump.</li>
-                Back pull-out design which simplifies inspection and maintenance without disturbing pipe work.</li>
-                <li>The pump casing shall have material of construction of Cast Iron FG 260 (standard supply), CF8, CF8M, axial suction, and radial discharge port, dynamically balanced impeller, steel shaft, and stainless steel shaft sleeve.</li>
-                <li>The pump shaft sealing will be by either gland packing or mechanical shaft seal suitable for 16 bar or 25 bar pressure rating based on shut off pressure of the pump.</li>
-                <li>The pump shall have closed type impellers and bowl diffusers with material of construction stainless steel AISI 304 sheet metal, pump shaft shall be made of stainless steel AISI 316 material.</li>
-                <li>The pump shall have a back pullout design so as to enable the rotating parts to be removed and serviced without dismantling the suction and discharge pipe work.</li>
-                <li>The diesel engine shall be supplied with a Radiator cooled type(standard supply) or Heat exchanger type.</li>
-                <li>The diesel engine shall be supplied with 12 volts DC or 24 volts DC battery and connection cables.</li>
-                <li>The entire pump set including the base plate and diesel engine are to be painted with RAL3002 shade.</li>
-                <li>Suitable for space saving installation systems and retrofit applications.</li>
-                <li>The split case construction shall enable the removal and dismantling of the internal pump parts like ball bearings, wear rings, shaft seal and impeller without disturbing the motor & pipe work.</li>
-                </ul>
-            </div>
-            
-            <div class="col-md-6">
-              <img height="360px" width="437.86 px" src="img/dieselEnginedrivenfirepump.jpeg" alt="Image" />
-              <img height="360px" src="img/dieselenginedetails.jpg" alt="Image" />
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-
-        <div id="Fire-Sprinklers">
-          <h1 class="about_title">Fire Sprinklers</h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              <h2>Description</h2>
-              <ul> 
-                <li>Designed for use in commercial occupancies such as banks, hotels, malls, factories, refineries, and chemical plants. </li>
-
-                <li>Discharge a hemispherical water spray pattern in the area beneath the sprinkler using a small frame and narrow profile bulb.</li>
-                
-
-                </ul>
-
-                <h2>Features</h2>
-                <ul>
-                  <li>UL and C-UL Listed; FM, NYC, LPCB, and VdS Approved</li>
-                  <li>For 5.6 K-Factor, horizontal and vertical sidewall sprinklers (TY3451, TY3335), see TFP161 for technical information and listing details
-                  </li>
-                  <li>For 5.6 K-factor, upright and pendent sprinklers (TY315, TY325), see TFP152 for technical information and listing details
-                  </li>
-                  <li>For 2.8, 5.6, and 8.0 K-factor, upright, pendent, and recessed pendent sprinkler (TY1151, TY1251, TY4851, TY4951, TY4151, TY4251, TY3151, TY3251), see TFP151 for technical information and listing details
-                  </li>
-                  
-                </ul>
-            </div>
-            
-            <div class="col-md-6">
-              <img height="480px" src="img/FireSprinkler.jpeg" alt="Images" />
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-       
-        <div id="Ball-Valves">
-          <h1 class="about_title">Ball Valves</h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              
-              <ul> 
-                <li>Quality Materials: Full Port Heavy Duty 1" Ball Valve is made of high quality 304 stainless steel, lead free, Safer and stronger, long lifetime. It is the ideal plug valve for high quality shut- off valves in industry or in the home and garden.</li><li>Suitable for a variety of media: The high-quality stainless steel ball valve is suitable for water, sea water, air, oil, and steam media with a temperature of -10 ℃～120℃.Since the ball valve has wiping properties during opening and closing, it can be used in media with suspended solid particles.</li><li>Convenient operation: This high pressure 1 inch ball valve has a comfortable operating handle, which opens and closes quickly. It only needs to rotate 90° from fully open to fully closed, which is convenient for quick control. When the handle is parallel to the pipe body, it is in an open state, and when it is vertical, it is in a closed state, so it is more convenient to observe whether the valve is open.</li><li>Good sealing: It has two sealing surfaces with good sealing performance and can achieve complete sealing. When fully open or fully closed, the sealing surface of the ball and the valve seat is isolated from the medium, and the medium will not cause erosion of the valve sealing surface when the medium passes.</li><li>Widely used: Ball valves are widely used in gardens, water pumps, corner rainwater tanks, external taps, rainwater connections with buckets, rainwater collectors, water pipes, etc. Also can be used for mechanical equipment, industrial equipment, water supply and drainage equipment.</li>
-
-                </ul>
-
-
-            </div>
-            
-            <div class="col-md-6">
-              <img height="360px" src="img/ballvalvesdetails1.jpg" alt="Image" />
-              <img height="360px" src="img/ballvalvesdetails2.jpg" alt="Image" />
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-
-
-        <div id="hose-reels">
-          <h1 class="about_title">Fixed Type Hose Reel and wall mounted Hose Reel
-          </h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              
-              <ul> 
-                <li>Corrosion-free Water Ways</li>
-                <li>Red Powder Coated Finishing</li>
-                <li>Compact space design</li>
-                <li>Available Hose – Rubber / Thermoplastic / PVC</li>
-                <li>Operating Pressure – 12 Bar ,16 Bar </li>
-                <li>Material-Hose drum made of MS. Fitted with 25 mm X 30 Mtr. </li>
-                <li>braided hose pipe with shut of nozzle and clamp.</li>
-                <li>Size-Drum length 36", hose pipe 25 mm X 30 Mtr</li>
-
-                </ul>
-
-
-            </div>
-            
-            <div class="col-md-6">
-              <img height="360px" src="img/hosereels.jpeg" alt="Image" />
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-
-
-        <div id="hose-box">
-          <h1 class="about_title">Hose Reel Cabinet-Type Single Door and Double Door</h1>
-          <br>
-
-          <div class="row">
-            <div class="col-md-6">
-              
-              <ul> 
-                <li>Wall Mounting Type ,Stand Mount Type</li>
-                  <li>For Swinging Hose Rell & Fixed Hose Reel</li>
-                    <li>Made out from 1.6 mm CRCA Sheet</li>
-                      <li>M.S. Hose box – 24” x 24” x 10” / 30”x 24”x 10” / 32” x 24” x 10” X27 1/2” x 31 1/2” x 15 1/2” / 29” x 41” x 16”</li>
-                        <li>FRP Hose Box – 30”x 24”x 10” / 32” x 24” x 10”</li>
-                          <li>Threaded Inlet</li>
-                            <li>Weatherproof</li>
-                              <li>Lightweight</li>
-                                <li>Finished by P.O. Red Color
-                  </li>
-
-                </ul>
-
-
-            </div>
-            
-            <div class="col-md-6">
-              <img height="360px" width="260px" src="img/hoseboxdoubledoor.jpeg" alt="Image" />
-              <img height="360px" width="260px" src="img/hoseboxdetails2.jpg" alt="Image" />
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-
-        <div id="hose-pipe">
-          <h1 class="about_title">Fire Hose Pipe and Branch pipe</h1>
-          <br>
-
-          <h2>Fire Hose Pipe –Type A & B</h2>
-          <div class="row">
-            
-            <div class="col-md-6">
-              
-              <ul> 
-                <li>Premium quality Rubber lined Single/Double Jacket Hose</li> 
-                <li>Circular woven Jacket made up of 100% Polyester  yarn/Canvas</li> 
-                <li>High Quality Synthetic EPDM Rubber Lining</li> 
-                <li>Light and Flexible, Sea Water and Weather Resistant,Ageing and Ozone Resistant.</li> 
-                <li>ISI Marked.</li> 
-                <li>UL Listed.</li> 
-                <li>Conforming to IS 636/1988  Type – A, ISI Marked.</li> 
-                <li>Standard Length:15 Mtrs & 30 Mtrs.</li> 
-                <li> End Connection: As per customer requirements.   </li>               
-                  
-
-                </ul>
-
-
-            </div>
-            
-            <div class="col-md-6">
-              <img height="300px" width="300px"  src="img/hosepipedetails.png" alt="Image" />
-            
-            </div>
-          </div>
-
-          <h2>Branch pipe</h2>
-          <div class="row">
-            
-            <div class="col-md-6">
-              
-              <ul> 
-                <li>Branch Pipe (ISI Marked). Its inlet connection is 2 ½ Male Instantaneous and its outlet is Solid Jet Nozzle. The material of Construction may be Gun Metal, Aluminum Alloy, or Stainless Steel. Its operating pressure is 150 PSI Max and is naturally polished. It is a basic firefighting nozzle commonly used by most Fire Brigades. These smooth bore tips create a concentrated jet pattern of water flow with maximum reach.</li> 
-                <li> Available in SS, Aluminium and GunMetal
-                   </li>               
-                  
-
-                </ul>
-
-
-            </div>
-            
-            <div class="col-md-6">
-              <img height="300px" width="300px"  src="img/branchpipedetails.jpg" alt="Image" />
-            
-            </div>
-          </div>
-        
-        </div>
-        <br /><br /><br />
-
+        </sc-for>
       </div>
     </div>
-    <!-- About End -->
+  </div>
+</div>
 
-    <!-- Footer Start -->
-    <div class="footer">
-      <div class="footer-top">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-3 col-md-6 footer-links">
-              <h4>About Us</h4>
-              <ul>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="index.html">Home</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="about.html">About us</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="portfolio.html">Our products</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="manufacturing.html">Certifications</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="contact.html">Contact Us</a>
-                </li>
-              </ul>
-            </div>
-
-            <div class="col-lg-3 col-md-6 footer-contact">
-              <h4>Contact Us</h4>
-              <p>
-                23,Maigher Residency<br />
-                Opp. DPS School, Phase-1<br />
-                Behind ISRO North Bopal, Bopal<br />
-                Gujarat, India. <br />
-                <strong>Phone:</strong> +91 9687610922<br />
-                <strong>Email:</strong> info@safeinox.com<br />
-              </p>
-
-              <div class="social-links">
-                <a href="#"><i class="ion-logo-twitter"></i></a>
-                <a href="#"><i class="ion-logo-facebook"></i></a>
-                <a href="#"><i class="ion-logo-linkedin"></i></a>
-                <a href="#"><i class="ion-logo-instagram"></i></a>
-                <a href="#"><i class="ion-logo-googleplus"></i></a>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 footer-newsletter">
-              <h4>Brochure</h4>
-              <img
-                src="img/SafeInoxQR.png"
-                class="img-fluid"
-                alt="Brochure"
-              />
-            </div>
-          </div>
-        </div>
+<!-- ============ BALL VALVES ============ -->
+<div id="valves" data-screen-label="Ball valve datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:70px">
+  <span id="Ball-Valves" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">AC—02</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">SS 304 Ball Valves &amp; Qinn Valves</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start">
+    <div style="position:sticky;top:120px;display:flex;flex-direction:column;gap:20px">
+      <div style="display:flex;align-items:center;justify-content:center;padding:32px;border:1px dashed rgba(23,24,26,.2)">
+        <img src="img/ballvalves.jpeg" alt="SS 304 ball valves" style="max-width:100%;max-height:230px;mix-blend-mode:multiply;filter:contrast(1.05)">
       </div>
-
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-6 copyright">
-            Copyright &copy; 2022 <a href="">Safeinox.com</a>. All Rights
-            Reserved
-          </div>
-          <div class="col-md-6 credit">
-            <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-            Designed by <a href="">Kavan Patel</a>
-          </div>
-        </div>
+      <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+        <div style="background:#f4f1ea;padding:18px 20px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:rgba(23,24,26,.5)">MATERIAL</div><div style="font-weight:800;font-size:16px;margin-top:4px">SS 304, lead-free</div></div>
+        <div style="background:#f4f1ea;padding:18px 20px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:rgba(23,24,26,.5)">TEMPERATURE</div><div style="font-weight:800;font-size:16px;margin-top:4px">−10 °C to 120 °C</div></div>
+        <div style="background:#f4f1ea;padding:18px 20px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:rgba(23,24,26,.5)">MEDIA</div><div style="font-weight:800;font-size:16px;margin-top:4px">Water, sea water, air, oil, steam</div></div>
+        <div style="background:#f4f1ea;padding:18px 20px"><div style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.16em;color:rgba(23,24,26,.5)">OPERATION</div><div style="font-weight:800;font-size:16px;margin-top:4px">90° quarter turn</div></div>
       </div>
     </div>
+    <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.15)">
+      <sc-for list="{{ valvePoints }}" as="pt" hint-placeholder-count="5">
+        <div style="display:flex;gap:20px;padding:16px 4px;border-bottom:1px solid rgba(23,24,26,.12);animation:vRise .7s both;animation-timeline:view();animation-range:entry 0% entry 30%">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;flex:none;width:24px;padding-top:3px">{{ pt.n }}</span>
+          <span style="font-size:14.5px;line-height:1.65;color:rgba(23,24,26,.75)"><span style="font-weight:700;color:#17181a">{{ pt.h }}</span> {{ pt.t }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
 
-    <!-- Footer End -->
+<!-- ============ HOSE REELS ============ -->
+<div id="hosereel" data-screen-label="Hose reel datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);background:#fff;scroll-margin-top:70px">
+  <span id="hose-reels" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">AC—03</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Fixed &amp; Wall-mounted Hose Reels</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <div style="background:#fff;padding:32px 34px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:18px">SPECIFICATION</div>
+      <sc-for list="{{ hoseReelSpecs }}" as="r" hint-placeholder-count="6">
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:10px 0;border-bottom:1px solid rgba(23,24,26,.1)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5)">{{ r.k }}</span>
+          <span style="font-size:13.5px;font-weight:600;text-align:right;max-width:60%">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+    <div style="background:#fff;padding:32px 34px;display:flex;flex-direction:column;gap:18px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em">CONSTRUCTION</div>
+      <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.12)">
+        <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)"><span style="color:#ff4d00">✷</span><span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">Corrosion-free water ways</span></div>
+        <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)"><span style="color:#ff4d00">✷</span><span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">Red powder-coated finishing</span></div>
+        <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)"><span style="color:#ff4d00">✷</span><span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">Compact, space-saving design</span></div>
+        <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)"><span style="color:#ff4d00">✷</span><span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">Shut-off nozzle and clamp included</span></div>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;padding:20px;border:1px dashed rgba(23,24,26,.2)">
+        <img src="img/hosereels.jpeg" alt="Hose reels" style="max-width:100%;max-height:180px;mix-blend-mode:multiply;filter:contrast(1.05)">
+      </div>
+    </div>
+  </div>
+</div>
 
-    <a href="#" class="back-to-top"><i class="ion-ios-arrow-up"></i></a>
+<!-- ============ HOSE BOXES ============ -->
+<div id="hosebox" data-screen-label="Hose box datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:70px">
+  <span id="hose-box" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">AC—04</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Hose Reel Cabinets — Single &amp; Double Door</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:.8fr 1.2fr;gap:56px;align-items:start">
+    <div style="display:flex;align-items:center;justify-content:center;padding:32px;border:1px dashed rgba(23,24,26,.2)">
+      <img src="img/hoseboxdoubledoor.jpeg" alt="Hose box double door" style="max-width:100%;max-height:280px;mix-blend-mode:multiply;filter:contrast(1.05)">
+    </div>
+    <div style="display:flex;flex-direction:column">
+      <sc-for list="{{ hoseBoxSpecs }}" as="r" hint-placeholder-count="7">
+        <div style="display:flex;justify-content:space-between;gap:16px;padding:12px 4px;border-bottom:1px solid rgba(23,24,26,.12)">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.1em;color:rgba(23,24,26,.5);flex:none">{{ r.k }}</span>
+          <span style="font-size:14px;font-weight:600;text-align:right">{{ r.v }}</span>
+        </div>
+      </sc-for>
+    </div>
+  </div>
+</div>
 
-    <!-- Libraries JS -->
-    <script src="lib/jquery/jquery.min.js"></script>
-    <script src="lib/jquery/jquery-migrate.min.js"></script>
-    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
+<!-- ============ HOSE PIPE & BRANCH PIPE ============ -->
+<div id="hosepipe" data-screen-label="Hose pipe datasheet" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);background:#fff;scroll-margin-top:70px">
+  <span id="hose-pipe" class="anchor-alias" aria-hidden="true"></span>
+  <div style="display:flex;align-items:baseline;gap:20px;margin-bottom:40px;flex-wrap:wrap">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">AC—05</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:clamp(28px,3vw,44px);text-transform:uppercase;line-height:1">Fire Hose Pipes &amp; Branch Pipes</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <div style="background:#fff;padding:32px 34px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:6px">FIRE HOSE PIPE — TYPE A &amp; B</div>
+      <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.12);margin-top:12px">
+        <sc-for list="{{ hosePipePoints }}" as="pt" hint-placeholder-count="7">
+          <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)">
+            <span style="color:#ff4d00;flex:none">✷</span>
+            <span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">{{ pt }}</span>
+          </div>
+        </sc-for>
+      </div>
+    </div>
+    <div style="background:#fff;padding:32px 34px">
+      <div style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.2em;margin-bottom:6px">BRANCH PIPE — ISI MARKED</div>
+      <div style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.12);margin-top:12px">
+        <sc-for list="{{ branchPipePoints }}" as="pt" hint-placeholder-count="6">
+          <div style="display:flex;gap:18px;padding:13px 4px;border-bottom:1px solid rgba(23,24,26,.12)">
+            <span style="color:#ff4d00;flex:none">✷</span>
+            <span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.75)">{{ pt }}</span>
+          </div>
+        </sc-for>
+      </div>
+      <div style="display:flex;align-items:center;justify-content:center;margin-top:22px;padding:20px;border:1px dashed rgba(23,24,26,.2)">
+        <img src="img/hosepipe.jpeg" alt="Fire hose pipe" style="max-width:100%;max-height:170px;mix-blend-mode:multiply;filter:contrast(1.05)">
+      </div>
+    </div>
+  </div>
+</div>
 
-    <!-- Main Javascript -->
-    <script src="js/main.js"></script>
-  </body>
+<!-- ============ CTA ============ -->
+<div data-screen-label="CTA" style="position:relative;overflow:hidden;background:#17181a;color:#f4f1ea;padding:90px 56px">
+  <div style="position:absolute;top:-40%;right:10%;width:700px;height:700px;background:radial-gradient(circle at center,rgba(255,77,0,.18),transparent 65%);pointer-events:none"></div>
+  <div style="position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(36px,4vw,60px);line-height:1;text-transform:uppercase">Need a datasheet<br>or a <span style="background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">custom duty point?</span></div>
+    <div style="display:flex;gap:16px">
+      <a href="contact.html" style="background:linear-gradient(100deg,#ff4d00,#ff7a00);color:#fff;padding:20px 40px;font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;transition:all .3s" style-hover="transform:translateY(-3px);box-shadow:0 14px 40px rgba(255,77,0,.35)">Get a Quote</a>
+      <a href="tel:+919687610922" style="border:1px solid rgba(244,241,234,.35);padding:20px 40px;font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;transition:all .3s" style-hover="border-color:#ff9a00;color:#ff9a00">+91 96876 10922</a>
+    </div>
+  </div>
+  <div style="position:relative;display:flex;justify-content:space-between;gap:40px;margin-top:70px;padding-top:28px;border-top:1px solid rgba(244,241,234,.12);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:rgba(244,241,234,.4)">
+    <span>© 2026 SAFEINOX. ALL RIGHTS RESERVED.</span>
+    <span>ISO 9001:2015 · CE CERTIFIED</span>
+    <span>AHMEDABAD, GUJARAT, INDIA</span>
+  </div>
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  constructor(props) {
+    super(props);
+    this.progressRef = React.createRef();
+  }
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (this.progressRef.current) this.progressRef.current.style.transform = 'scaleX(' + (max > 0 ? y / max : 0) + ')';
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+  }
+
+  renderVals() {
+    return {
+      progressRef: this.progressRef,
+      ccPump: [
+        { k: 'STRUCTURE', v: 'End suction pump' },
+        { k: 'INLET', v: 'DN50 Flange' },
+        { k: 'OUTLET', v: 'DN50 Flange' },
+        { k: 'CONNECTION RATING', v: 'PN16' },
+        { k: 'FLOW', v: '10.8 m³/h (180 LPM)' },
+        { k: 'HEAD', v: '80 m' },
+        { k: 'SPEED', v: '2900 rpm' },
+        { k: 'NPSHr', v: '2.3 m' }
+      ],
+      lbPump: [
+        { k: 'STRUCTURE', v: 'End suction pump' },
+        { k: 'INLET', v: 'DN100 Flange' },
+        { k: 'OUTLET', v: 'DN65 Flange' },
+        { k: 'CONNECTION RATING', v: 'PN16' },
+        { k: 'IMPELLER DIA', v: '251 mm' },
+        { k: 'FLOW', v: '72 m³/h (1200 LPM)' },
+        { k: 'HEAD', v: '80 m' },
+        { k: 'SPEED', v: '2900 rpm' },
+        { k: 'NPSHr', v: '4.4 m' }
+      ],
+      pumpMaterial: [
+        { k: 'PUMP CASE', v: 'Cast iron' },
+        { k: 'BODY INLET', v: 'Cast iron' },
+        { k: 'BODY OUTLET', v: 'Cast iron' },
+        { k: 'SHAFT', v: 'Stainless steel' },
+        { k: 'BEARING', v: 'Bearing steel' },
+        { k: 'BASE', v: 'Carbon steel' }
+      ],
+      ccEngine: [
+        { k: 'TYPE', v: 'Asynchronous motor' },
+        { k: 'POWER', v: '7.5 kW' },
+        { k: 'RATED CURRENT', v: '14.4 A' },
+        { k: 'SPEED', v: '2900 rpm' },
+        { k: 'VOLTAGE', v: '380–440 V' },
+        { k: 'FREQUENCY', v: '50 Hz' },
+        { k: 'INSULATION', v: 'Class F' },
+        { k: 'PROTECTION', v: 'IP55' }
+      ],
+      lbEngine: [
+        { k: 'TYPE', v: 'Asynchronous motor' },
+        { k: 'POWER', v: '37 kW' },
+        { k: 'RATED CURRENT', v: '67.4 A' },
+        { k: 'SPEED', v: '2900 rpm' },
+        { k: 'VOLTAGE', v: '380–440 V' },
+        { k: 'FREQUENCY', v: '50 Hz' },
+        { k: 'INSULATION', v: 'Class F' },
+        { k: 'PROTECTION', v: 'IP55' }
+      ],
+      dieselPoints: [
+        { n: '01', t: 'Installation ensures the safety of human life, buildings, and expensive equipment and plants. To be used only where positive suction is provided.' },
+        { n: '02', t: 'Available as diesel engine driven as well as electric motor driven pump sets.' },
+        { n: '03', t: 'Back pull-out design simplifies inspection and maintenance without disturbing pipework.' },
+        { n: '04', t: 'Pump casing in Cast Iron FG 260 (standard), CF8 or CF8M — axial suction, radial discharge, dynamically balanced impeller, steel shaft with stainless steel shaft sleeve.' },
+        { n: '05', t: 'Shaft sealing by gland packing or mechanical seal, suitable for 16 bar or 25 bar rating based on pump shut-off pressure.' },
+        { n: '06', t: 'Closed-type impellers and bowl diffusers in stainless steel AISI 304 sheet metal; pump shaft in stainless steel AISI 316.' },
+        { n: '07', t: 'Rotating parts can be removed and serviced without dismantling suction and discharge pipework.' },
+        { n: '08', t: 'Diesel engine supplied radiator-cooled (standard) or heat-exchanger type.' },
+        { n: '09', t: 'Supplied with 12 V DC or 24 V DC battery and connection cables.' },
+        { n: '10', t: 'Entire pump set, base plate and engine painted in fire red RAL3002.' },
+        { n: '11', t: 'Split-case construction allows removal of bearings, wear rings, shaft seal and impeller without disturbing motor and pipework. Suitable for space-saving and retrofit installations.' }
+      ],
+      sprinklerPoints: [
+        'UL and C-UL Listed; FM, NYC, LPCB and VdS Approved.',
+        '5.6 K-factor horizontal and vertical sidewall sprinklers (TY3451, TY3335) — see TFP161 for technical information and listing details.',
+        '5.6 K-factor upright and pendent sprinklers (TY315, TY325) — see TFP152 for technical information and listing details.',
+        '2.8, 5.6 and 8.0 K-factor upright, pendent and recessed pendent sprinklers (TY1151, TY1251, TY4851, TY4951, TY4151, TY4251, TY3151, TY3251) — see TFP151.'
+      ],
+      valvePoints: [
+        { n: '01', h: 'Quality materials:', t: 'full-port heavy-duty ball valve in high-quality 304 stainless steel, lead-free — safer, stronger, long lifetime.' },
+        { n: '02', h: 'Media versatility:', t: 'suitable for water, sea water, air, oil and steam from −10 °C to 120 °C. Wiping action during operation allows use with suspended solid particles.' },
+        { n: '03', h: 'Convenient operation:', t: '90° from fully open to fully closed. Handle parallel to pipe = open; perpendicular = closed — valve state visible at a glance.' },
+        { n: '04', h: 'Good sealing:', t: 'two sealing surfaces achieve complete shut-off; sealing faces are isolated from the medium when fully open or closed, preventing erosion.' },
+        { n: '05', h: 'Widely used:', t: 'pump lines, water supply and drainage, industrial and mechanical equipment, gardens and rainwater systems.' }
+      ],
+      hoseReelSpecs: [
+        { k: 'TYPE', v: 'Fixed / wall-mounted' },
+        { k: 'HOSE OPTIONS', v: 'Rubber / Thermoplastic / PVC' },
+        { k: 'OPERATING PRESSURE', v: '12 bar / 16 bar' },
+        { k: 'DRUM', v: 'MS drum, length 36"' },
+        { k: 'HOSE SIZE', v: '25 mm × 30 m braided' },
+        { k: 'FITTINGS', v: 'Shut-off nozzle + clamp' }
+      ],
+      hoseBoxSpecs: [
+        { k: 'MOUNTING', v: 'Wall mounting / stand mount' },
+        { k: 'SUITS', v: 'Swinging & fixed hose reels' },
+        { k: 'SHEET', v: '1.6 mm CRCA' },
+        { k: 'MS SIZES', v: '24×24×10" · 30×24×10" · 32×24×10" · 27½×31½×15½" · 29×41×16"' },
+        { k: 'FRP SIZES', v: '30×24×10" · 32×24×10"' },
+        { k: 'INLET', v: 'Threaded' },
+        { k: 'FINISH', v: 'P.O. red, weatherproof, lightweight' }
+      ],
+      hosePipePoints: [
+        'Premium-quality rubber-lined single / double jacket hose.',
+        'Circular woven jacket in 100% polyester yarn / canvas.',
+        'High-quality synthetic EPDM rubber lining.',
+        'Light and flexible; sea-water, weather, ageing and ozone resistant.',
+        'ISI marked and UL listed, conforming to IS 636/1988 Type A.',
+        'Standard lengths 15 m and 30 m.',
+        'End connections as per customer requirement.'
+      ],
+      branchPipePoints: [
+        'Inlet: 2½" male instantaneous. Outlet: solid jet nozzle.',
+        'Materials: gun metal, aluminium alloy or stainless steel.',
+        'Operating pressure 150 PSI max, naturally polished.',
+        'The basic firefighting nozzle used by most fire brigades.',
+        'Smooth-bore tips create a concentrated jet with maximum reach.',
+        'ISI marked.'
+      ]
+    };
+  }
+}
+</script>
+</body>
 </html>

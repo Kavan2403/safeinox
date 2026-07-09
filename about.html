@@ -1,313 +1,242 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>SafeInox</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="SafeInox" name="keywords" />
-    <meta content="SafeInox" name="description" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>About SafeInox | Fire Safety Manufacturing</title>
+<meta name="description" content="Meet SafeInox, an Ahmedabad fire safety equipment manufacturer serving customers in more than 320 cities across India.">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="icon" href="img/safe inox logo.png">
+<script src="./support.js"></script>
+<script defer src="./js/luxury.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/luxury.css">
+<style>
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;background:#f4f1ea;color:#17181a;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit}
+::selection{background:#ff4d00;color:#fff}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes vRise{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:translateY(0)}}
+@keyframes vZoom{from{transform:scale(1.12)}to{transform:scale(1)}}
+</style>
+</helmet>
 
-    <!-- Favicon -->
-    <link href="img/safe inox logo.png" rel="icon" />
+<!-- scroll progress -->
+<div style="position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:rgba(23,24,26,.08)">
+  <div ref="{{ progressRef }}" style="height:100%;background:linear-gradient(90deg,#ff4d00,#ff9a00);transform:scaleX(0);transform-origin:left"></div>
+</div>
+<!-- grain -->
+<div style="position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.045;background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%22.9%22 numOctaves=%222%22/></filter><rect width=%22160%22 height=%22160%22 filter=%22url(%23n)%22/></svg>')"></div>
 
-    <!-- Google Font -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Raleway:200,300,400,500,600,700,800,900&display=swap"
-      rel="stylesheet"
-    />
+<!-- nav -->
+<div class="site-nav" style="position:fixed;top:2px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 56px;background:rgba(244,241,234,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(23,24,26,.08)">
+  <a class="site-brand" href="index.html" style="display:flex;align-items:baseline;gap:12px">
+    <span style="font-weight:900;font-stretch:125%;font-size:22px;letter-spacing:.02em">SAFE<span style="color:#ff4d00">INOX</span></span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.28em;color:rgba(23,24,26,.45)">FIRE &amp; SAFETY</span>
+  </a>
+  <div class="site-nav-links" style="display:flex;align-items:center;gap:36px;font-size:13.5px;font-weight:600;letter-spacing:.04em">
+    <a href="index.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">HOME</a>
+    <a href="portfolio.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">PRODUCTS</a>
+    <a href="manufacturing.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">MANUFACTURING</a>
+    <a href="#top" style="color:#ff4d00">ABOUT</a>
+    <a href="contact.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">CONTACT</a>
+    <a href="contact.html" style="background:#17181a;color:#f4f1ea;padding:12px 24px;font-weight:700;font-size:12.5px;letter-spacing:.1em;transition:all .3s" style-hover="background:#ff4d00;color:#fff">GET A QUOTE</a>
+  </div>
+</div>
 
-    <!-- Libraries CSS -->
-    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
-
-    <!-- Main Stylesheet -->
-    <link href="css/style.css" rel="stylesheet" />
-  </head>
-
-  <body>
-    <!-- Nav Start -->
-    <div id="nav">
-      <div class="container-fluid">
-        <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-          <a href="index.html" class="navbar-brand">
-            <img src="img/safe inox logo.png" alt="Logo" />
-          </a>
-          <button
-            type="button"
-            class="navbar-toggler"
-            data-toggle="collapse"
-            data-target="#navbarCollapse"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <div
-            class="collapse navbar-collapse justify-content-between"
-            id="navbarCollapse"
-          >
-            <div class="navbar-nav ml-auto">
-              <a href="index.html" class="nav-item nav-link">Home</a>
-              <a href="about.html" class="nav-item nav-link active">About</a>
-              <div class="nav-item dropdown ">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Fire Pumps</a
-                >
-              <div class="dropdown-menu">
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/closecouplefirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Centrifugal Monoblock Pumps</a>
-                <a href="productdetails.html#Diesel-Engine-Driven-Fire-Pumps" class="dropdown-item"><img
-                  src="img/dieselEnginedrivenfirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Diesel Engine driven Pumps
-              </a>
-                
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/multistagepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Multistage Pump</a>
-                
-              </div>
-            </div>
-            <div class="nav-item dropdown">
-              <a
-                href="#"
-                class="nav-link dropdown-toggle"
-                data-toggle="dropdown"
-                >Fire Accessories</a
-              >
-            <div class="dropdown-menu">
-              <a href="productdetails.html#Fire-Sprinklers" class="dropdown-item"><img
-                src="img/FireSprinkler.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Fire Sprinklers</a>
-
-             
-
-              <a href="productdetails.html#Ball-Valves" class="dropdown-item"><img
-                src="img/qinnvalves.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Valves</a>
-              
-              <a href="productdetails.html#hose-pipe" class="dropdown-item"><img
-                src="img/hosepipe.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Pipes</a>
-
-              <a href="productdetails.html#hose-reels" class="dropdown-item"><img
-                src="img/hosereels.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Reels</a>
-              
-            </div>
-          </div>
-
-
-              <a href="portfolio.html" class="nav-item nav-link">Products</a>
-              <a href="productdetails.html" class="nav-item nav-link"
-                >Product Detail</a
-              >
-              <div class="nav-item dropdown">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Pages</a
-                >
-                <div class="dropdown-menu">
-                  <a href="manufacturing.html" class="dropdown-item">Manufacturing Facilities</a>
-                  <a href="team.html" class="dropdown-item">Team Members</a>
-                  
-                  <a href="client.html" class="dropdown-item">Clients</a>
-                  
-                </div>
-              </div>
-              <a href="contact.html" class="nav-item nav-link">Contact</a>
-            </div>
-          </div>
-        </nav>
-      </div>
+<!-- ============ HERO ============ -->
+<div id="top" data-screen-label="About hero" style="position:relative;overflow:hidden;padding:170px 56px 70px;border-bottom:1px solid rgba(23,24,26,.12)">
+  <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(23,24,26,.045) 0 1px,transparent 1px 160px);pointer-events:none"></div>
+  <div style="position:relative;display:flex;flex-direction:column;gap:26px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em;animation:fadeIn 1s .2s both">ABOUT SAFEINOX — EST. 2022, AHMEDABAD</div>
+    <div role="heading" aria-level="1" style="font-weight:900;font-stretch:125%;font-size:clamp(52px,6.4vw,100px);line-height:.94;letter-spacing:-.01em;text-transform:uppercase;max-width:1100px">
+      <div style="overflow:hidden;padding-bottom:.06em"><div style="animation:lineUp 1s .15s cubic-bezier(.2,.8,.2,1) both">A journey that keeps</div></div>
+      <div style="overflow:hidden;padding-bottom:.08em"><div style="animation:lineUp 1s .3s cubic-bezier(.2,.8,.2,1) both">people's safety at the <span style="background:linear-gradient(100deg,#ff4d00 20%,#ff9a00 80%);-webkit-background-clip:text;background-clip:text;color:transparent">centre.</span></div></div>
     </div>
-    <!-- Nav End -->
+  </div>
+</div>
 
-    <!-- About Start-->
-    <div class="about mt-100">
-      <div class="container">
-        <div class="section-header">
-          <h2>About Us</h2>
-          <p>
-            Established in the year 2022 under the brand name Safeinox,now recognized as a Safeinox
-Fire and Safety Equipment, An ISO 9001:2015
-Certified Prominent Manufacturer and Supplier For Premium and Affordable RangeOf
-Different type of Pump, Fire Pump and Fire Engine Confirming to Indian Standardsand
-OtherRelevantStandards.
-We have emerged to become one of the most trusted innovative Supplier Of Fire Pump,
-Fire Engine and many Other Similar Products For Commercial ,Industrial Applications.
-Safeinox Brand is Renowned for the quality of its product reliability of services. Safeinox
-is also well established in the field of Fire and safety Equipment.
-          </p>
-        </div>
-
-        <div class="row align-items-center">
-          <div class="col-md-12">
-            <div class="about-img">
-              <img src="img/about.jpg" alt="" class="img-fluid" />
-            </div>
-            <div class="about-content">
-              <h2>Welcome to Our Site</h2>
-              <p>
-                Safeinox Fire And Safety Equipment are committed to raise
-the bar of excellence in the area of services, products and
-quality. We believe in continuously delivering the same by
-upholding
-the highest ethical standard, commitment integrity.
-Our state of art manufacturing setups and strategically placed
-branch oﬃces across India and abroad makes us the most preferred
-company in the country for contract manufacturing and services.
-              </p>
-            </div>
-          </div>
-        </div>
-
-        <div class="row">
-          <div class="col-md-6">
-            <div class="about-img">
-              <img src="img/about-story.jpeg" alt="" class="img-fluid" />
-            </div>
-            <div class="about-content">
-              <h2>Our Story</h2>
-              <p>
-                Started journey keeping safety and needs of people in the center, we are now leading brand in the Fire and safety sector with more than 50+ products, recognised over 25+ states in India and we have network and customers in more than 320 cities across India.
-              </p>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="about-img">
-              <img src="img/about-goal.jpg" alt="" class="img-fluid" />
-            </div>
-            <div class="about-content">
-              <h2>Our Goal</h2>
-              <p>
-                Safeinox Fire And Safety Equipment aspires to be
-recognized as a fore front global leader and synonymous
-for saving lives and protecting properties in the fire and
-safety sector.
-                Providing highest quality of products made using latest
-                techologies, thoroughly tested, considering market requirements
-                with competitive prices, Customer safety and satisfaction is
-                primary Goal of SafeInox.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
+<!-- ============ STORY ============ -->
+<div data-screen-label="Story" style="display:grid;grid-template-columns:1fr 1fr;border-bottom:1px solid rgba(23,24,26,.12)">
+  <div style="padding:90px 56px;display:flex;flex-direction:column;gap:22px;border-right:1px solid rgba(23,24,26,.12)">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">01 — OUR STORY</div>
+    <p style="margin:0;font-size:17px;line-height:1.8;color:rgba(23,24,26,.75);animation:vRise .9s both;animation-timeline:view();animation-range:entry 0% entry 50%">SafeInox began in 2022 with the safety and needs of people at the centre. Today we are a leading progressive firm in fire-fighting equipment manufacturing and consulting — a recognised brand in the fire and safety sector.</p>
+    <p style="margin:0;font-size:15.5px;line-height:1.8;color:rgba(23,24,26,.6);animation:vRise .9s .1s both;animation-timeline:view();animation-range:entry 0% entry 55%">With more than 50 products, recognition in over 25 states, and customers in more than 320 cities across India, our commitment stays the same: optimum quality at minimum cost, with safety, security and protection that cares for people and the environment.</p>
+    <div style="display:flex;gap:12px;margin-top:8px;animation:vRise .9s .15s both;animation-timeline:view();animation-range:entry 0% entry 60%">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;border:1px solid rgba(23,24,26,.25);padding:9px 16px">ISO 9001:2015</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;border:1px solid rgba(23,24,26,.25);padding:9px 16px">CE CERTIFIED</span>
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.16em;border:1px solid rgba(23,24,26,.25);padding:9px 16px">ISI MARKED RANGE</span>
     </div>
-    <!-- About End -->
+  </div>
+  <div class="media-frame" style="position:relative;overflow:hidden;min-height:480px">
+    <img src="img/about-story.jpeg" alt="A collaborative team placing their hands together" loading="lazy" style="animation:vZoom 1s both;animation-timeline:view();animation-range:entry 0% exit 100%">
+    <div style="position:absolute;left:0;bottom:0;background:#17181a;color:#f4f1ea;padding:14px 22px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.18em">PEOPLE-CENTRED FROM DAY ONE</div>
+  </div>
+</div>
 
-    <!-- Footer Start -->
-    <div class="footer">
-      <div class="footer-top">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-3 col-md-6 footer-links">
-              <h4>About Us</h4>
-              <ul>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="index.html">Home</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="about.html">About us</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="portfolio.html">Our products</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="manufacturing.html">Certifications</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="contact.html">Contact Us</a>
-                </li>
-              </ul>
-            </div>
+<!-- ============ TEAM ============ -->
+<div id="team" data-screen-label="Team" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:80px">
+  <div style="display:flex;align-items:baseline;gap:24px;margin-bottom:44px">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">02</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:46px;text-transform:uppercase;line-height:1">Leadership &amp; quality</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div class="team-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <article style="background:#fff;padding:34px 30px;display:flex;flex-direction:column;gap:28px">
+      <span aria-hidden="true" style="font-weight:900;font-stretch:125%;font-size:72px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,77,0,.5)">KP</span>
+      <span><strong style="display:block;font-size:20px">Ketanbhai Patel</strong><small style="display:block;margin-top:7px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#ff4d00">FOUNDER</small></span>
+    </article>
+    <article style="background:#fff;padding:34px 30px;display:flex;flex-direction:column;gap:28px">
+      <span aria-hidden="true" style="font-weight:900;font-stretch:125%;font-size:72px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,77,0,.5)">DP</span>
+      <span><strong style="display:block;font-size:20px">Devanshi Patel</strong><small style="display:block;margin-top:7px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#ff4d00">DIRECTOR</small></span>
+    </article>
+    <article style="background:#fff;padding:34px 30px;display:flex;flex-direction:column;gap:28px">
+      <span aria-hidden="true" style="font-weight:900;font-stretch:125%;font-size:72px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,77,0,.5)">RI</span>
+      <span><strong style="display:block;font-size:20px">Rajanbhai Iyar</strong><small style="display:block;margin-top:7px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#ff4d00">SALES &amp; MARKETING HEAD</small></span>
+    </article>
+    <article style="background:#fff;padding:34px 30px;display:flex;flex-direction:column;gap:28px">
+      <span aria-hidden="true" style="font-weight:900;font-stretch:125%;font-size:72px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,77,0,.5)">JP</span>
+      <span><strong style="display:block;font-size:20px">Jigar Patel</strong><small style="display:block;margin-top:7px;font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.16em;color:#ff4d00">QUALITY CONTROL HEAD</small></span>
+    </article>
+  </div>
+</div>
 
-            <div class="col-lg-3 col-md-6 footer-contact">
-              <h4>Contact Us</h4>
-              <p>
-                23,Maigher Residency<br />
-                Opp. DPS School, Phase-1<br />
-                Behind ISRO North Bopal, Bopal<br />
-                Gujarat, India. <br />
-                <strong>Phone:</strong> +91 9687610922<br />
-                <strong>Email:</strong> info@safeinox.com<br />
-              </p>
+<!-- ============ STATS ============ -->
+<div ref="{{ statsRef }}" data-screen-label="Stats" style="display:grid;grid-template-columns:repeat(4,1fr);border-bottom:1px solid rgba(23,24,26,.12);background:#fff">
+  <div style="min-width:0;padding:56px clamp(24px,3vw,56px);border-right:1px solid rgba(23,24,26,.12)">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(44px,5vw,80px);line-height:1;background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">{{ statProducts }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:rgba(23,24,26,.55);margin-top:14px">CERTIFIED PRODUCTS</div>
+  </div>
+  <div style="min-width:0;padding:56px clamp(24px,3vw,56px);border-right:1px solid rgba(23,24,26,.12)">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(44px,5vw,80px);line-height:1;background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">{{ statStates }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:rgba(23,24,26,.55);margin-top:14px">STATES IN INDIA</div>
+  </div>
+  <div style="min-width:0;padding:56px clamp(24px,3vw,56px);border-right:1px solid rgba(23,24,26,.12)">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(44px,5vw,80px);line-height:1;background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">{{ statCities }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:rgba(23,24,26,.55);margin-top:14px">CITIES SERVED</div>
+  </div>
+  <div style="min-width:0;padding:56px clamp(24px,3vw,56px)">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(44px,5vw,80px);line-height:1;background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">{{ statCompanies }}</div>
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.2em;color:rgba(23,24,26,.55);margin-top:14px">COMPANIES SERVED</div>
+  </div>
+</div>
 
-              <div class="social-links">
-                <a href="#"><i class="ion-logo-twitter"></i></a>
-                <a href="#"><i class="ion-logo-facebook"></i></a>
-                <a href="#"><i class="ion-logo-linkedin"></i></a>
-                <a href="#"><i class="ion-logo-instagram"></i></a>
-                <a href="#"><i class="ion-logo-googleplus"></i></a>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 footer-newsletter">
-              <h4>Brochure</h4>
-              <img
-                src="img/SafeInoxQR.png"
-                class="img-fluid"
-                alt="Brochure"
-              />
-            </div>
-          </div>
-        </div>
+<!-- ============ SEGMENTS ============ -->
+<div data-screen-label="Segments" style="position:relative;overflow:hidden;padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12)">
+  <div style="position:absolute;top:36px;right:36px;font-weight:900;font-stretch:125%;font-size:200px;line-height:1;color:transparent;-webkit-text-stroke:1.5px rgba(255,77,0,.14);pointer-events:none;user-select:none">03</div>
+  <div style="margin-bottom:44px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em;margin-bottom:14px">03 — WHO WE PROTECT</div>
+    <div style="font-weight:900;font-stretch:125%;font-size:46px;line-height:1;text-transform:uppercase">Sectors we serve.</div>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;column-gap:56px;border-top:1px solid rgba(23,24,26,.15)">
+    <sc-for list="{{ segments }}" as="seg" hint-placeholder-count="10">
+      <div style="display:flex;align-items:center;gap:26px;padding:18px 8px;border-bottom:1px solid rgba(23,24,26,.15);transition:all .35s;cursor:default;animation:vRise .8s both;animation-timeline:view();animation-range:entry 0% entry 35%" style-hover="padding-left:26px;background:#fff">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:rgba(23,24,26,.4);width:28px">{{ seg.num }}</span>
+        <span style="font-weight:700;font-size:20px;letter-spacing:.01em">{{ seg.name }}</span>
+        <span style="margin-left:auto;color:#ff4d00;font-size:16px">✷</span>
       </div>
+    </sc-for>
+  </div>
+</div>
 
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-6 copyright">
-            Copyright &copy; 2022 <a href="">Safeinox.com</a>. All Rights
-            Reserved
-          </div>
-          <div class="col-md-6 credit">
-            <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-            Designed by <a href="">Kavan Patel</a>
-          </div>
-        </div>
-      </div>
+<!-- ============ CTA ============ -->
+<div data-screen-label="CTA" style="position:relative;overflow:hidden;background:#17181a;color:#f4f1ea;padding:90px 56px">
+  <div style="position:absolute;top:-40%;right:10%;width:700px;height:700px;background:radial-gradient(circle at center,rgba(255,77,0,.18),transparent 65%);pointer-events:none"></div>
+  <div style="position:relative;display:flex;align-items:center;justify-content:space-between;gap:40px;flex-wrap:wrap">
+    <div style="font-weight:900;font-stretch:125%;font-size:clamp(36px,4vw,60px);line-height:1;text-transform:uppercase">Work with a team that<br>takes fire <span style="background:linear-gradient(100deg,#ff4d00,#ff9a00);-webkit-background-clip:text;background-clip:text;color:transparent">seriously.</span></div>
+    <div style="display:flex;gap:16px">
+      <a href="contact.html" style="background:linear-gradient(100deg,#ff4d00,#ff7a00);color:#fff;padding:20px 40px;font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;transition:all .3s" style-hover="transform:translateY(-3px);box-shadow:0 14px 40px rgba(255,77,0,.35)">Contact Us</a>
+      <a href="portfolio.html" style="border:1px solid rgba(244,241,234,.35);padding:20px 40px;font-weight:600;font-size:14px;letter-spacing:.1em;text-transform:uppercase;transition:all .3s" style-hover="border-color:#ff9a00;color:#ff9a00">See Products</a>
     </div>
-    <!-- Footer End -->
+  </div>
+  <div style="position:relative;display:flex;justify-content:space-between;gap:40px;margin-top:70px;padding-top:28px;border-top:1px solid rgba(244,241,234,.12);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:rgba(244,241,234,.4)">
+    <span>© 2026 SAFEINOX. ALL RIGHTS RESERVED.</span>
+    <span>ISO 9001:2015 · CE CERTIFIED</span>
+    <span>AHMEDABAD, GUJARAT, INDIA</span>
+  </div>
+</div>
 
-    <a href="#" class="back-to-top"><i class="ion-ios-arrow-up"></i></a>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { statsP: 0 };
 
-    <!-- Libraries JS -->
-    <script src="lib/jquery/jquery.min.js"></script>
-    <script src="lib/jquery/jquery-migrate.min.js"></script>
-    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
+  constructor(props) {
+    super(props);
+    this.progressRef = React.createRef();
+    this.statsRef = React.createRef();
+    this.counted = false;
+  }
 
-    <!-- Main Javascript -->
-    <script src="js/main.js"></script>
-  </body>
+  componentDidMount() {
+    this.reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    this.onScroll = () => {
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (this.progressRef.current) this.progressRef.current.style.transform = 'scaleX(' + (max > 0 ? y / max : 0) + ')';
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+    this.io = new IntersectionObserver((entries) => {
+      entries.forEach((e) => {
+        if (e.isIntersecting && !this.counted) { this.counted = true; this.runCount(); this.io.disconnect(); }
+      });
+    }, { threshold: 0.3 });
+    if (this.statsRef.current) this.io.observe(this.statsRef.current);
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+    if (this.io) this.io.disconnect();
+  }
+
+  runCount() {
+    if (this.reduceMotion) {
+      this.setState({ statsP: 1 });
+      return;
+    }
+    const t0 = performance.now(), dur = 1900;
+    const tick = (t) => {
+      const x = Math.min(1, (t - t0) / dur);
+      this.setState({ statsP: 1 - Math.pow(1 - x, 3) });
+      if (x < 1) requestAnimationFrame(tick);
+    };
+    requestAnimationFrame(tick);
+  }
+
+  renderVals() {
+    const p = this.state.statsP;
+    const n = (v) => Math.round(v * p);
+    return {
+      progressRef: this.progressRef,
+      statsRef: this.statsRef,
+      statProducts: n(50) + '+',
+      statStates: n(25) + '+',
+      statCities: n(320) + '+',
+      statCompanies: String(n(499)),
+      segments: [
+        { num: '01', name: 'Chemical & Pharmaceutical' },
+        { num: '02', name: 'Petrochemical' },
+        { num: '03', name: 'Building & Construction' },
+        { num: '04', name: 'Port Trust of India' },
+        { num: '05', name: 'Residential Buildings' },
+        { num: '06', name: 'Mines & Minerals' },
+        { num: '07', name: 'Hospitals' },
+        { num: '08', name: 'Hotels & Real Estate' },
+        { num: '09', name: 'Automobiles' },
+        { num: '10', name: 'Schools' }
+      ]
+    };
+  }
+}
+</script>
+</body>
 </html>

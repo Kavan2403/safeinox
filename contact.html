@@ -1,321 +1,215 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="utf-8" />
-    <title>SafeInox</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
-    <meta content="SafeInox" name="keywords" />
-    <meta content="SafeInox" name="description" />
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact SafeInox | Request a Fire Safety Quote</title>
+<meta name="description" content="Contact SafeInox in Ahmedabad for fire pumps, sprinklers, valves, hydrant accessories, technical guidance and project quotations.">
+<meta name="theme-color" content="#f4f1ea">
+<link rel="icon" href="img/safe inox logo.png">
+<script src="./support.js"></script>
+<script defer src="./js/luxury.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet data-dc-atomics>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<link rel="stylesheet" href="css/luxury.css">
+<style>
+html{scroll-behavior:smooth;overflow-x:hidden}
+body{margin:0;background:#f4f1ea;color:#17181a;font-family:'Archivo',sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+a:hover{color:inherit}
+::selection{background:#ff4d00;color:#fff}
+input,textarea,select{font-family:'Archivo',sans-serif}
+input:focus,textarea:focus,select:focus{outline:2px solid #ff4d00;outline-offset:-1px}
+@keyframes lineUp{from{transform:translateY(110%)}to{transform:translateY(0)}}
+@keyframes fadeIn{from{opacity:0}to{opacity:1}}
+@keyframes vRise{from{opacity:0;transform:translateY(70px)}to{opacity:1;transform:translateY(0)}}
+</style>
+</helmet>
 
-    <!-- Favicon -->
-    <link href="img/safe inox logo.png" rel="icon" />
+<!-- scroll progress -->
+<div style="position:fixed;top:0;left:0;right:0;height:2px;z-index:60;background:rgba(23,24,26,.08)">
+  <div ref="{{ progressRef }}" style="height:100%;background:linear-gradient(90deg,#ff4d00,#ff9a00);transform:scaleX(0);transform-origin:left"></div>
+</div>
+<!-- grain -->
+<div style="position:fixed;inset:0;z-index:70;pointer-events:none;opacity:.045;background-image:url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 width=%22160%22 height=%22160%22><filter id=%22n%22><feTurbulence type=%22fractalNoise%22 baseFrequency=%22.9%22 numOctaves=%222%22/></filter><rect width=%22160%22 height=%22160%22 filter=%22url(%23n)%22/></svg>')"></div>
 
-    <!-- Google Font -->
-    <link
-      href="https://fonts.googleapis.com/css?family=Raleway:200,300,400,500,600,700,800,900&display=swap"
-      rel="stylesheet"
-    />
+<!-- nav -->
+<div class="site-nav" style="position:fixed;top:2px;left:0;right:0;z-index:50;display:flex;align-items:center;justify-content:space-between;padding:18px 56px;background:rgba(244,241,234,.82);backdrop-filter:blur(16px);border-bottom:1px solid rgba(23,24,26,.08)">
+  <a class="site-brand" href="index.html" style="display:flex;align-items:baseline;gap:12px">
+    <span style="font-weight:900;font-stretch:125%;font-size:22px;letter-spacing:.02em">SAFE<span style="color:#ff4d00">INOX</span></span>
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:10px;letter-spacing:.28em;color:rgba(23,24,26,.45)">FIRE &amp; SAFETY</span>
+  </a>
+  <div class="site-nav-links" style="display:flex;align-items:center;gap:36px;font-size:13.5px;font-weight:600;letter-spacing:.04em">
+    <a href="index.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">HOME</a>
+    <a href="portfolio.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">PRODUCTS</a>
+    <a href="manufacturing.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">MANUFACTURING</a>
+    <a href="about.html" style="color:rgba(23,24,26,.65);transition:color .25s" style-hover="color:#ff4d00">ABOUT</a>
+    <a href="#top" style="color:#ff4d00">CONTACT</a>
+    <a href="#form" style="background:#17181a;color:#f4f1ea;padding:12px 24px;font-weight:700;font-size:12.5px;letter-spacing:.1em;transition:all .3s" style-hover="background:#ff4d00;color:#fff">GET A QUOTE</a>
+  </div>
+</div>
 
-    <!-- Libraries CSS -->
-    <link href="lib/bootstrap/css/bootstrap.min.css" rel="stylesheet" />
-    <link href="lib/ionicons/css/ionicons.min.css" rel="stylesheet" />
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet" />
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet" />
-
-    <!-- Main Stylesheet -->
-    <link href="css/style.css" rel="stylesheet" />
-  </head>
-
-  <body>
-    <!-- Nav Start -->
-    <div id="nav">
-      <div class="container-fluid">
-        <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-          <a href="index.html" class="navbar-brand">
-            <img src="img/safe inox logo.png" alt="Logo" />
-          </a>
-          <button
-            type="button"
-            class="navbar-toggler"
-            data-toggle="collapse"
-            data-target="#navbarCollapse"
-          >
-            <span class="navbar-toggler-icon"></span>
-          </button>
-
-          <div
-            class="collapse navbar-collapse justify-content-between"
-            id="navbarCollapse"
-          >
-            <div class="navbar-nav ml-auto">
-              <a href="index.html" class="nav-item nav-link">Home</a>
-              <a href="about.html" class="nav-item nav-link">About</a>
-              <div class="nav-item dropdown ">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Fire Pumps</a
-                >
-              <div class="dropdown-menu">
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/closecouplefirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Centrifugal Monoblock Pumps</a>
-                <a href="productdetails.html#Diesel-Engine-Driven-Fire-Pumps" class="dropdown-item"><img
-                  src="img/dieselEnginedrivenfirepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Diesel Engine driven Pumps
-              </a>
-                
-                <a href="productdetails.html#Close-Couple-Centrifugal-Monoblock-Fire-Pumps" class="dropdown-item"><img
-                  src="img/multistagepump.jpeg"
-                  class="img-fluid"
-                  alt="Portfolio"
-                /><br/>Multistage Pump</a>
-                
-              </div>
-            </div>
-            <div class="nav-item dropdown">
-              <a
-                href="#"
-                class="nav-link dropdown-toggle"
-                data-toggle="dropdown"
-                >Fire Accessories</a
-              >
-            <div class="dropdown-menu">
-              <a href="productdetails.html#Fire-Sprinklers" class="dropdown-item"><img
-                src="img/FireSprinkler.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Fire Sprinklers</a>
-
-             
-
-              <a href="productdetails.html#Ball-Valves" class="dropdown-item"><img
-                src="img/qinnvalves.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Valves</a>
-              
-              <a href="productdetails.html#hose-pipe" class="dropdown-item"><img
-                src="img/hosepipe.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Pipes</a>
-
-              <a href="productdetails.html#hose-reels" class="dropdown-item"><img
-                src="img/hosereels.jpeg"
-                class="img-fluid"
-                alt="Portfolio"
-              /><br/>Hose Reels</a>
-              
-            </div>
-          </div>
-
-
-              <a href="portfolio.html" class="nav-item nav-link">Products</a>
-              <a href="productdetails.html" class="nav-item nav-link"
-                >Product Detail</a
-              >
-              <div class="nav-item dropdown">
-                <a
-                  href="#"
-                  class="nav-link dropdown-toggle"
-                  data-toggle="dropdown"
-                  >Pages</a
-                >
-                <div class="dropdown-menu">
-                  <a href="manufacturing.html" class="dropdown-item">Manufacturing Facilities</a>
-                  <a href="team.html" class="dropdown-item">Team Members</a>
-                  
-                  <a href="client.html" class="dropdown-item">Clients</a>
-                  
-                </div>
-              </div>
-              <a href="contact.html" class="nav-item nav-link active">Contact</a>
-            </div>
-          </div>
-        </nav>
-      </div>
+<!-- ============ HERO ============ -->
+<div id="top" data-screen-label="Contact hero" style="position:relative;overflow:hidden;padding:170px 56px 60px;border-bottom:1px solid rgba(23,24,26,.12)">
+  <div style="position:absolute;inset:0;background:repeating-linear-gradient(90deg,rgba(23,24,26,.045) 0 1px,transparent 1px 160px);pointer-events:none"></div>
+  <div style="position:relative;display:flex;flex-direction:column;gap:26px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em;animation:fadeIn 1s .2s both">CONTACT — WE RESPOND WITHIN ONE BUSINESS DAY</div>
+    <div role="heading" aria-level="1" style="font-weight:900;font-stretch:125%;font-size:clamp(56px,7vw,110px);line-height:.94;letter-spacing:-.01em;text-transform:uppercase">
+      <div style="overflow:hidden;padding-bottom:.06em"><div style="animation:lineUp 1s .15s cubic-bezier(.2,.8,.2,1) both">Let's talk</div></div>
+      <div style="overflow:hidden;padding-bottom:.08em"><div style="animation:lineUp 1s .3s cubic-bezier(.2,.8,.2,1) both">fire <span style="background:linear-gradient(100deg,#ff4d00 20%,#ff9a00 80%);-webkit-background-clip:text;background-clip:text;color:transparent">safety.</span></div></div>
     </div>
-    <!-- Nav End -->
+  </div>
+</div>
 
-    <!-- Contact Start -->
-    <div class="contact mt-100">
-      <div class="container">
-        <div class="section-header">
-          <h2>Contact Us</h2>
-          <p>Reach out to us for enquiry in detail.</p>
-        </div>
-
-        <div class="row">
-          <div class="col-md-6">
-            <div class="form">
-              <form class="contactForm">
-                <div class="form-row">
-                  <div class="form-group col-sm-6">
-                    <input
-                      type="text"
-                      class="form-control p-4"
-                      id="name"
-                      placeholder="Your Name"
-                      required="required"
-                      data-validation-required-message="Please enter your name"
-                    />
-                    <p class="help-block text-danger"></p>
-                  </div>
-                  <div class="form-group col-sm-6">
-                    <input
-                      type="email"
-                      class="form-control p-4"
-                      id="email"
-                      placeholder="Your Email"
-                      required="required"
-                      data-validation-required-message="Please enter your email"
-                    />
-                    <p class="help-block text-danger"></p>
-                  </div>
-                </div>
-                <div class="form-group">
-                  <input
-                    type="text"
-                    class="form-control p-4"
-                    id="subject"
-                    placeholder="Subject"
-                    required="required"
-                    data-validation-required-message="Please enter a subject"
-                  />
-                  <p class="help-block text-danger"></p>
-                </div>
-                <div class="form-group">
-                  <textarea
-                    class="form-control"
-                    rows="5"
-                    id="message"
-                    placeholder="Message"
-                    required="required"
-                    data-validation-required-message="Please enter your message"
-                  ></textarea>
-                  <p class="help-block text-danger"></p>
-                </div>
-                <div>
-                  <button class="btn" type="submit">Send Message</button>
-                </div>
-              </form>
-            </div>
-          </div>
-          <div class="col-md-6">
-            <div class="map">
-              <iframe
-              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.581037315042!2d72.44825507605769!3d23.03915041570806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9b8d3e704d6d%3A0xcabb613f62c79521!2sMaighar%20Residency%2C%20Ahmedabad%2C%20Gujarat%20380058!5e0!3m2!1sen!2sin!4v1717060871392!5m2!1sen!2sin"
-                width="600"
-                height="450"
-                style="border: 0"
-                allowfullscreen=""
-                loading="lazy"
-                referrerpolicy="no-referrer-when-downgrade"
-              ></iframe>
-            </div>
-          </div>
-        </div>
-      </div>
+<!-- ============ CONTACT GRID ============ -->
+<div data-screen-label="Contact details and form" style="display:grid;grid-template-columns:.9fr 1.1fr;border-bottom:1px solid rgba(23,24,26,.12)">
+  <!-- left: details -->
+  <div style="border-right:1px solid rgba(23,24,26,.12);display:flex;flex-direction:column">
+    <a href="mailto:info@safeinox.com" style="display:flex;flex-direction:column;gap:6px;padding:38px 48px;border-bottom:1px solid rgba(23,24,26,.12);transition:background .3s" style-hover="background:#fff">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#ff4d00">EMAIL</span>
+      <span style="font-weight:800;font-size:24px">info@safeinox.com</span>
+    </a>
+    <a href="tel:+919687610922" style="display:flex;flex-direction:column;gap:6px;padding:38px 48px;border-bottom:1px solid rgba(23,24,26,.12);transition:background .3s" style-hover="background:#fff">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#ff4d00">PHONE</span>
+      <span style="font-weight:800;font-size:24px">+91 96876 10922</span>
+    </a>
+    <div style="display:flex;flex-direction:column;gap:6px;padding:38px 48px;border-bottom:1px solid rgba(23,24,26,.12)">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.2em;color:#ff4d00">WORKS &amp; OFFICE</span>
+      <span style="font-weight:600;font-size:17px;line-height:1.6">23, Maigher Residency, Opp. DPS School,<br>Phase-1, Behind ISRO, North Bopal,<br>Ahmedabad, Gujarat</span>
     </div>
-    <!-- Contact End -->
-
-    <!-- Footer Start -->
-    <div class="footer">
-      <div class="footer-top">
-        <div class="container">
-          <div class="row">
-            <div class="col-lg-3 col-md-6 footer-links">
-              <h4>About Us</h4>
-              <ul>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="index.html">Home</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="about.html">About us</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="portfolio.html">Our products</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="manufacturing.html">Certifications</a>
-                </li>
-                <li>
-                  <i class="ion-ios-arrow-forward"></i>
-                  <a href="contact.html">Contact Us</a>
-                </li>
-              </ul>
-            </div>
-
-            <div class="col-lg-3 col-md-6 footer-contact">
-              <h4>Contact Us</h4>
-              <p>
-                23,Maigher Residency<br />
-                Opp. DPS School, Phase-1<br />
-                Behind ISRO North Bopal, Bopal<br />
-                Gujarat, India. <br />
-                <strong>Phone:</strong> +91 9687610922<br />
-                <strong>Email:</strong> info@safeinox.com<br />
-              </p>
-
-              <div class="social-links">
-                <a href="#"><i class="ion-logo-twitter"></i></a>
-                <a href="#"><i class="ion-logo-facebook"></i></a>
-                <a href="#"><i class="ion-logo-linkedin"></i></a>
-                <a href="#"><i class="ion-logo-instagram"></i></a>
-                <a href="#"><i class="ion-logo-googleplus"></i></a>
-              </div>
-            </div>
-
-            <div class="col-lg-3 col-md-6 footer-newsletter">
-              <h4>Brochure</h4>
-              <img
-                src="img/SafeInoxQR.png"
-                class="img-fluid"
-                alt="Brochure"
-              />
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <div class="container">
-        <div class="row align-items-center">
-          <div class="col-md-6 copyright">
-            Copyright &copy; 2022 <a href="">Safeinox.com</a>. All Rights
-            Reserved
-          </div>
-          <div class="col-md-6 credit">
-            <!--/*** This template is free as long as you keep the footer author’s credit link/attribution link/backlink. If you'd like to use the template without the footer author’s credit link/attribution link/backlink, you can purchase the Credit Removal License from "https://htmlcodex.com/credit-removal". Thank you for your support. ***/-->
-            Designed by <a href="">Kavan Patel</a>
-          </div>
-        </div>
-      </div>
+    <div class="media-frame" style="flex:1;min-height:280px;position:relative;display:flex;align-items:center;justify-content:center">
+      <iframe title="SafeInox office in North Bopal, Ahmedabad" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3671.581037315042!2d72.44825507605769!3d23.03915041570806!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x395e9b8d3e704d6d%3A0xcabb613f62c79521!2sMaighar%20Residency%2C%20Ahmedabad%2C%20Gujarat%20380058!5e0!3m2!1sen!2sin!4v1717060871392!5m2!1sen!2sin" style="border:0" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
     </div>
-    <!-- Footer End -->
+  </div>
 
-    <a href="#" class="back-to-top"><i class="ion-ios-arrow-up"></i></a>
+  <!-- right: enquiry form -->
+  <div id="form" style="padding:56px 56px 64px;display:flex;flex-direction:column;gap:22px;scroll-margin-top:90px">
+    <div style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">ENQUIRY FORM</div>
+    <div style="font-weight:900;font-stretch:125%;font-size:38px;line-height:1;text-transform:uppercase">Tell us what you're protecting.</div>
+    <sc-if value="{{ sent }}" hint-placeholder-val="{{ false }}">
+      <div style="border:1px solid #1f8a5b;background:#eef7f1;color:#155c3d;padding:22px 26px;display:flex;gap:14px;align-items:center">
+        <span style="width:10px;height:10px;border-radius:50%;background:#1f8a5b"></span>
+        <span style="font-weight:600;font-size:15px">Your enquiry is ready in your email app. Send the prepared message to complete your request.</span>
+      </div>
+    </sc-if>
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:18px">
+      <label style="display:flex;flex-direction:column;gap:8px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">NAME *</span>
+        <input type="text" name="name" autocomplete="name" required value="{{ fName }}" onChange="{{ setName }}" placeholder="Your name" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">COMPANY</span>
+        <input type="text" name="company" autocomplete="organization" value="{{ fCompany }}" onChange="{{ setCompany }}" placeholder="Company / site" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">PHONE *</span>
+        <input type="tel" name="phone" autocomplete="tel" inputmode="tel" required value="{{ fPhone }}" onChange="{{ setPhone }}" placeholder="+91" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px">
+      </label>
+      <label style="display:flex;flex-direction:column;gap:8px">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">EMAIL</span>
+        <input type="email" name="email" autocomplete="email" value="{{ fEmail }}" onChange="{{ setEmail }}" placeholder="you@company.com" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px">
+      </label>
+    </div>
+    <label style="display:flex;flex-direction:column;gap:8px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">PRODUCT OF INTEREST</span>
+      <select name="product" value="{{ fProduct }}" onChange="{{ setProduct }}" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px;appearance:none">
+        <option value="">Select a category…</option>
+        <option value="pumps">Fire Pumps</option>
+        <option value="sprinklers">Fire Sprinklers</option>
+        <option value="valves">Valves</option>
+        <option value="hose">Hose &amp; Hydrant Accessories</option>
+        <option value="consulting">Consulting / Complete System</option>
+      </select>
+    </label>
+    <label style="display:flex;flex-direction:column;gap:8px">
+      <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.18em;color:rgba(23,24,26,.55)">MESSAGE *</span>
+      <textarea name="message" required value="{{ fMsg }}" onChange="{{ setMsg }}" rows="5" placeholder="Site type, flow / head requirements, timelines…" style="border:1px solid rgba(23,24,26,.25);background:#fff;padding:15px 16px;font-size:15px;resize:vertical"></textarea>
+    </label>
+    <div style="display:flex;align-items:center;gap:20px">
+      <button type="button" onClick="{{ submit }}" style="background:linear-gradient(100deg,#ff4d00,#ff7a00);color:#fff;border:none;cursor:pointer;padding:18px 38px;font-weight:800;font-size:14px;letter-spacing:.1em;text-transform:uppercase;font-family:'Archivo',sans-serif;transition:all .3s" style-hover="transform:translateY(-3px);box-shadow:0 14px 40px rgba(255,77,0,.35)">Prepare Enquiry</button>
+      <span style="font-size:13px;color:rgba(23,24,26,.5)">{{ formHint }}</span>
+    </div>
+  </div>
+</div>
 
-    <!-- Libraries JS -->
-    <script src="lib/jquery/jquery.min.js"></script>
-    <script src="lib/jquery/jquery-migrate.min.js"></script>
-    <script src="lib/bootstrap/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/counterup/counterup.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
+<!-- ============ FOOTER ============ -->
+<div data-screen-label="Footer" style="position:relative;overflow:hidden;background:#17181a;color:#f4f1ea;padding:56px">
+  <div style="position:absolute;top:-60%;right:10%;width:700px;height:700px;background:radial-gradient(circle at center,rgba(255,77,0,.15),transparent 65%);pointer-events:none"></div>
+  <div style="position:relative;display:flex;justify-content:space-between;gap:40px;flex-wrap:wrap;align-items:center">
+    <span style="font-weight:900;font-stretch:125%;font-size:20px">SAFE<span style="color:#ff4d00">INOX</span></span>
+    <div style="display:flex;gap:32px;font-size:13.5px;color:rgba(244,241,234,.65)">
+      <a href="index.html" style-hover="color:#ff9a00">Home</a>
+      <a href="portfolio.html" style-hover="color:#ff9a00">Products</a>
+      <a href="manufacturing.html" style-hover="color:#ff9a00">Manufacturing</a>
+      <a href="about.html" style-hover="color:#ff9a00">About</a>
+    </div>
+  </div>
+  <div style="position:relative;display:flex;justify-content:space-between;gap:40px;margin-top:44px;padding-top:26px;border-top:1px solid rgba(244,241,234,.12);font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.1em;color:rgba(244,241,234,.4)">
+    <span>© 2026 SAFEINOX. ALL RIGHTS RESERVED.</span>
+    <span>ISO 9001:2015 · CE CERTIFIED</span>
+    <span>AHMEDABAD, GUJARAT, INDIA</span>
+  </div>
+</div>
 
-    <!-- Main Javascript -->
-    <script src="js/main.js"></script>
-  </body>
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = { name: '', company: '', phone: '', email: '', product: '', msg: '', sent: false };
+
+  constructor(props) {
+    super(props);
+    this.progressRef = React.createRef();
+  }
+
+  componentDidMount() {
+    this.onScroll = () => {
+      const y = window.scrollY;
+      const max = document.documentElement.scrollHeight - window.innerHeight;
+      if (this.progressRef.current) this.progressRef.current.style.transform = 'scaleX(' + (max > 0 ? y / max : 0) + ')';
+    };
+    window.addEventListener('scroll', this.onScroll, { passive: true });
+  }
+
+  componentWillUnmount() {
+    window.removeEventListener('scroll', this.onScroll);
+  }
+
+  renderVals() {
+    const s = this.state;
+    const required = s.name.trim() && s.phone.trim() && s.msg.trim();
+    return {
+      progressRef: this.progressRef,
+      sent: s.sent,
+      fName: s.name, fCompany: s.company, fPhone: s.phone, fEmail: s.email, fProduct: s.product, fMsg: s.msg,
+      setName: (e) => this.setState({ name: e.target.value, sent: false }),
+      setCompany: (e) => this.setState({ company: e.target.value, sent: false }),
+      setPhone: (e) => this.setState({ phone: e.target.value, sent: false }),
+      setEmail: (e) => this.setState({ email: e.target.value, sent: false }),
+      setProduct: (e) => this.setState({ product: e.target.value, sent: false }),
+      setMsg: (e) => this.setState({ msg: e.target.value, sent: false }),
+      formHint: s.sent ? '' : (required ? 'Ready to send.' : 'Name, phone and message are required.'),
+      submit: () => {
+        if (!required) return;
+        const subject = encodeURIComponent('SafeInox enquiry' + (s.product ? ' — ' + s.product : ''));
+        const body = encodeURIComponent(
+          'Name: ' + s.name + '\n' +
+          'Company / site: ' + (s.company || 'Not provided') + '\n' +
+          'Phone: ' + s.phone + '\n' +
+          'Email: ' + (s.email || 'Not provided') + '\n' +
+          'Product: ' + (s.product || 'Not specified') + '\n\n' +
+          s.msg
+        );
+        window.location.href = 'mailto:info@safeinox.com?subject=' + subject + '&body=' + body;
+        this.setState({ sent: true });
+      }
+    };
+  }
+}
+</script>
+</body>
 </html>
