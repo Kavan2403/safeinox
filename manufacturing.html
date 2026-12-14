@@ -111,7 +111,7 @@ a:hover{color:inherit}
     <p style="margin:0;font-size:15.5px;line-height:1.75;color:rgba(23,24,26,.6)">SafeInox is committed to supplying fire-fighting equipment of optimum quality at minimum cost — with safety, security and protection that cares for people and the environment.</p>
   </div>
   <div style="display:flex;flex-direction:column;justify-content:center;padding:60px 56px">
-    <sc-for list="{{ commitments }}" as="c" hint-placeholder-count="4">
+    <sc-for list="{{ commitments }}" as="c" hint-placeholder-count="5">
       <div style="display:flex;gap:22px;align-items:center;padding:20px 4px;border-bottom:1px solid rgba(23,24,26,.12);animation:vRise .8s both;animation-timeline:view();animation-range:entry 0% entry 35%">
         <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;width:24px">{{ c.k }}</span>
         <span style="font-weight:700;font-size:18px">{{ c.name }}</span>
@@ -172,7 +172,8 @@ class Component extends DCLogic {
         { k: 'A', name: 'ISO 9001:2015 quality management' },
         { k: 'B', name: 'CE certified product range' },
         { k: 'C', name: 'ISI marked hydrant accessories' },
-        { k: 'D', name: 'In-house hydraulic type-testing' }
+        { k: 'D', name: 'In-house hydraulic type-testing' },
+        { k: 'E', name: 'UL Mark certified Products' }
       ]
     };
   }
