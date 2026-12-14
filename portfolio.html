@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Fire Safety Products | SafeInox</title>
-<meta name="description" content="Explore SafeInox fire pumps, sprinklers, stainless steel valves, hose reels, hose pipes, hose boxes and hydrant accessories.">
+<meta name="description" content="Explore SafeInox fire pumps, jockey and split casing pumps, sprinklers, deluge and wet alarm valves, flexible sprinkler droppers, thermal aerosol extinguishers, hose reels, hose pipes, hose boxes and hydrant accessories.">
 <meta name="theme-color" content="#f4f1ea">
 <link rel="icon" href="img/safe inox logo.png">
 <script src="./support.js"></script>
@@ -68,6 +68,7 @@ a:hover{color:inherit}
       <a href="#sprinklers" style="border:1px solid rgba(23,24,26,.3);padding:12px 22px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">02 — SPRINKLERS</a>
       <a href="#valves" style="border:1px solid rgba(23,24,26,.3);padding:12px 22px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">03 — VALVES</a>
       <a href="#hose" style="border:1px solid rgba(23,24,26,.3);padding:12px 22px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">04 — HOSE &amp; HYDRANT</a>
+      <a href="#suppression" style="border:1px solid rgba(23,24,26,.3);padding:12px 22px;font-family:'IBM Plex Mono',monospace;font-size:12px;letter-spacing:.14em;transition:all .3s" style-hover="background:#17181a;color:#f4f1ea">05 — SUPPRESSION &amp; DROPPERS</a>
     </div>
   </div>
 </div>
@@ -80,7 +81,7 @@ a:hover{color:inherit}
     <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
-    <sc-for list="{{ pumps }}" as="p" hint-placeholder-count="5">
+    <sc-for list="{{ pumps }}" as="p" hint-placeholder-count="7">
       <div style="background:#f4f1ea;display:grid;grid-template-columns:240px 1fr;gap:0;transition:background .3s;animation:vRise .9s cubic-bezier(.2,.8,.2,1) both;animation-timeline:view();animation-range:entry 0% entry 40%" style-hover="background:#fff">
         <div style="display:flex;align-items:center;justify-content:center;padding:24px;border-right:1px dashed rgba(23,24,26,.15)">
           <img src="{{ p.img }}" alt="{{ p.name }}" style="max-width:100%;max-height:190px;mix-blend-mode:multiply;filter:contrast(1.05)">
@@ -137,7 +138,7 @@ a:hover{color:inherit}
     <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
   </div>
   <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
-    <sc-for list="{{ valves }}" as="p" hint-placeholder-count="2">
+    <sc-for list="{{ valves }}" as="p" hint-placeholder-count="4">
       <div style="background:#f4f1ea;display:grid;grid-template-columns:240px 1fr;transition:background .3s;animation:vRise .9s both;animation-timeline:view();animation-range:entry 0% entry 40%" style-hover="background:#fff">
         <div style="display:flex;align-items:center;justify-content:center;padding:24px;border-right:1px dashed rgba(23,24,26,.15)">
           <img src="{{ p.img }}" alt="{{ p.name }}" style="max-width:100%;max-height:190px;mix-blend-mode:multiply;filter:contrast(1.05)">
@@ -179,6 +180,38 @@ a:hover{color:inherit}
           <span style="font-weight:800;font-size:19px;line-height:1.25">{{ p.name }}</span>
           <span style="font-size:13.5px;line-height:1.6;color:rgba(23,24,26,.6)">{{ p.desc }}</span>
           <a href="productdetails.html#{{ p.anchor }}" style="display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ff4d00;margin-top:2px;transition:gap .3s" style-hover="gap:14px">Full technical details <span>→</span></a>
+        </div>
+      </div>
+    </sc-for>
+  </div>
+</div>
+
+<!-- ============ 05 SUPPRESSION & SPRINKLER ACCESSORIES ============ -->
+<div id="suppression" data-screen-label="Suppression" style="padding:90px 56px;border-bottom:1px solid rgba(23,24,26,.12);scroll-margin-top:70px">
+  <div style="display:flex;align-items:baseline;gap:24px;margin-bottom:44px">
+    <span style="font-family:'IBM Plex Mono',monospace;font-size:12px;color:#ff4d00;letter-spacing:.24em">05</span>
+    <span style="font-weight:900;font-stretch:125%;font-size:46px;text-transform:uppercase;line-height:1">Suppression &amp; Sprinkler Accessories</span>
+    <span style="flex:1;border-bottom:1px solid rgba(23,24,26,.15)"></span>
+  </div>
+  <div style="display:grid;grid-template-columns:1fr 1fr;gap:1px;background:rgba(23,24,26,.12);border:1px solid rgba(23,24,26,.12)">
+    <sc-for list="{{ suppression }}" as="p" hint-placeholder-count="2">
+      <div style="background:#f4f1ea;display:grid;grid-template-columns:240px 1fr;transition:background .3s;animation:vRise .9s both;animation-timeline:view();animation-range:entry 0% entry 40%" style-hover="background:#fff">
+        <div style="display:flex;align-items:center;justify-content:center;padding:24px;border-right:1px dashed rgba(23,24,26,.15)">
+          <img src="{{ p.img }}" alt="{{ p.name }}" style="max-width:100%;max-height:190px;mix-blend-mode:multiply;filter:contrast(1.05)">
+        </div>
+        <div style="display:flex;flex-direction:column;gap:12px;padding:28px 30px">
+          <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;color:#ff4d00;letter-spacing:.18em">{{ p.code }}</span>
+          <span style="font-weight:800;font-size:21px;line-height:1.2">{{ p.name }}</span>
+          <span style="font-size:14px;line-height:1.6;color:rgba(23,24,26,.6)">{{ p.desc }}</span>
+          <span style="display:flex;flex-direction:column;border-top:1px solid rgba(23,24,26,.12);margin-top:4px">
+            <sc-for list="{{ p.specs }}" as="sp" hint-placeholder-count="4">
+              <span style="display:flex;justify-content:space-between;gap:16px;padding:8px 0;border-bottom:1px solid rgba(23,24,26,.09)">
+                <span style="font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:.12em;color:rgba(23,24,26,.5)">{{ sp.k }}</span>
+                <span style="font-size:13px;font-weight:600;text-align:right">{{ sp.v }}</span>
+              </span>
+            </sc-for>
+          </span>
+          <a href="productdetails.html#{{ p.anchor }}" style="display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ff4d00;margin-top:6px;transition:gap .3s" style-hover="gap:14px">Full technical details <span>→</span></a>
         </div>
       </div>
     </sc-for>
@@ -227,17 +260,17 @@ class Component extends DCLogic {
     return {
       progressRef: this.progressRef,
       pumps: [
-        { code: 'FP—01', anchor: 'cc-pump', technical: true, name: 'Close Couple Centrifugal Monoblock Fire Pumps', desc: 'End-suction monoblock pumps for hydrant and sprinkler duty. Model SIFPISW-50-250A.', specs: [
-          { k: 'FLOW', v: '10.8 m³/h (180 LPM)' },
-          { k: 'HEAD', v: '80 m' },
+        { code: 'FP—01', anchor: 'cc-pump', technical: true, name: 'Close Couple Centrifugal Monoblock Fire Pumps', desc: 'End-suction monoblock main fire pumps for hydrant and sprinkler duty. Datasheet model SIFPISW-50-250A.', specs: [
+          { k: 'FLOW', v: '38.4–240 m³/h (640–4000 LPM)' },
+          { k: 'HEAD', v: '60–140 m' },
           { k: 'SPEED', v: '2900 RPM' },
-          { k: 'MOTOR', v: '7.5 kW · IP55' }
+          { k: 'MOTOR', v: '380–440 V · IP55' }
         ], img: 'img/closecouplefirepump.jpeg' },
-        { code: 'FP—02', anchor: 'lb-pump', technical: true, name: 'Long Barrel Centrifugal Monoblock Fire Pumps', desc: 'Extended-barrel design for higher flows at hydrant duty points. Model SIFPIS-100-65-250A.', specs: [
-          { k: 'FLOW', v: '72 m³/h (1200 LPM)' },
-          { k: 'HEAD', v: '80 m' },
-          { k: 'INLET / OUTLET', v: 'DN100 / DN65 · PN16' },
-          { k: 'MOTOR', v: '37 kW · IP55' }
+        { code: 'FP—02', anchor: 'lb-pump', technical: true, name: 'Long Barrel Centrifugal Monoblock Fire Pumps', desc: 'Long-coupled main fire pumps for higher flows at hydrant duty points. Datasheet model SIFPIS-100-65-250A.', specs: [
+          { k: 'FLOW', v: '38.4–240 m³/h (640–4000 LPM)' },
+          { k: 'HEAD', v: '60–140 m' },
+          { k: 'SPEED', v: '2900 RPM' },
+          { k: 'MOTOR', v: '380–440 V · IP55' }
         ], img: 'img/longbarrelfirepump.jpeg' },
         { code: 'FP—03', anchor: 'pumps', technical: false, name: 'Multistage Fire Pumps', desc: 'Stainless internals with serviceable back pull-out construction.', specs: [
           { k: 'IMPELLERS', v: 'SS 304' },
@@ -245,18 +278,30 @@ class Component extends DCLogic {
           { k: 'CONSTRUCTION', v: 'Back pull-out' },
           { k: 'DUTY', v: 'Hydrant & sprinkler' }
         ], img: 'img/multistagepump.jpeg' },
-        { code: 'FP—04', anchor: 'pumps', technical: false, name: 'Multistage Multi-outlet Fire Pumps', desc: 'Multiple outlets for hydrant networks fed from a single set.', specs: [
-          { k: 'OUTLETS', v: 'Multiple' },
-          { k: 'MOC', v: 'SS 304' },
-          { k: 'DUTY', v: 'Hydrant networks' },
-          { k: 'TESTING', v: 'Type-tested in-house' }
+        { code: 'FP—04', anchor: 'pumps', technical: false, name: 'Multistage Multi-outlet Fire Pumps', desc: 'High-efficiency horizontal multistage design with multiple outlet configurations — feeds several hydrant pressures from a single set.', specs: [
+          { k: 'FLOW', v: 'Up to 300 m³/h' },
+          { k: 'HEAD', v: 'Up to 220 m' },
+          { k: 'SPEED', v: '1450 / 2900 RPM' },
+          { k: 'MOTOR', v: '380–440 V · IP55' }
         ], img: 'img/multistagemultioutlet.jpeg' },
         { code: 'FP—05', anchor: 'diesel', technical: true, name: 'Diesel Engine Driven Fire Pumps', desc: 'Independent of mains power — radiator or heat-exchanger cooled.', specs: [
-          { k: 'COOLING', v: 'Radiator / heat-exchanger' },
-          { k: 'STARTING', v: '12 V / 24 V DC' },
-          { k: 'FINISH', v: 'Fire red RAL3002' },
-          { k: 'DUTY', v: 'Standby fire protection' }
-        ], img: 'img/dieselEnginedrivenfirepump.jpeg' }
+          { k: 'FLOW', v: '57.6–172.9 m³/h (960–2880 LPM)' },
+          { k: 'HEAD', v: '70–200 m' },
+          { k: 'STARTING', v: '24 V DC' },
+          { k: 'COOLING', v: 'Radiator / heat-exchanger' }
+        ], img: 'img/dieselEnginedrivenfirepump.jpeg' },
+        { code: 'FP—06', anchor: 'jockey', technical: true, name: 'Jockey Pumps', desc: 'Horizontal or vertical pressure-maintenance pumps that keep the fire main charged and prevent false main-pump starts.', specs: [
+          { k: 'FLOW', v: '7.8–12 m³/h (130–200 LPM)' },
+          { k: 'HEAD', v: '60–140 m' },
+          { k: 'CONFIGURATION', v: 'Horizontal / vertical' },
+          { k: 'MOTOR', v: '380–440 V · IP55' }
+        ], img: 'img/jockeypump.jpg' },
+        { code: 'FP—07', anchor: 'split-case', technical: true, name: 'Split Casing Centrifugal Fire Pumps', desc: 'Horizontal, long-coupled split-case pumps for large hydrant and sprinkler demands.', specs: [
+          { k: 'FLOW', v: 'Up to 2500 m³/h' },
+          { k: 'HEAD', v: 'Up to 200 m' },
+          { k: 'SPEED', v: '1450 / 2900 RPM' },
+          { k: 'MOTOR', v: '380–440 V · IP55' }
+        ], img: 'img/splitcasingpump.jpg' }
       ],
       valves: [
         { code: 'VL—01', anchor: 'valves', name: 'SS 304 Ball Valves', desc: 'Quarter-turn valves for water, oil, air and steam service.', specs: [
@@ -265,16 +310,42 @@ class Component extends DCLogic {
           { k: 'MEDIA', v: 'Water, oil, air, steam' },
           { k: 'OPERATION', v: 'Quarter turn' }
         ], img: 'img/ballvalves.jpeg' },
-        { code: 'VL—02', anchor: 'valves', name: 'Qinn Valves', desc: 'Compact shut-off valves for hydrant and sprinkler lines.', specs: [
-          { k: 'MOC', v: 'SS 304' },
-          { k: 'APPLICATION', v: 'Hydrant & sprinkler lines' },
-          { k: 'OPERATION', v: 'Quarter turn' }
-        ], img: 'img/qinnvalves.jpeg' }
+        { code: 'VL—02', anchor: 'qinn', name: 'Qinn Valves', desc: 'Qinn valve ranges for firefighting, plumbing & pneumatic, petro line, transformer, steam (IBR and non-IBR) and marine line service.', specs: [
+          { k: 'RANGES', v: '8 valve families' },
+          { k: 'STEAM LINE', v: 'IBR certified & non-IBR' },
+          { k: 'STANDARDS', v: 'IS 778 · IS 5312 · IS 13095 · IS 14846' }
+        ], img: 'img/qinnvalves.jpeg' },
+        { code: 'VL—03', anchor: 'deluge', name: 'Deluge Valves', desc: 'Open-system valves that flood the whole zone on detection — supplied with full basic trim.', specs: [
+          { k: 'SIZES', v: 'DN80 · DN100 · DN150' },
+          { k: 'WORKING / TEST', v: '16 bar / 25 bar' },
+          { k: 'BODY', v: 'Ductile iron / cast steel' },
+          { k: 'MOUNTING', v: 'Vertical / horizontal' }
+        ], img: 'img/delugevalve.jpg' },
+        { code: 'VL—04', anchor: 'wet-alarm', name: 'Wet Alarm Valves', desc: 'Check valve for wet-pipe sprinkler risers with water-motor gong and pressure-switch alarms.', specs: [
+          { k: 'SIZES', v: 'DN80 · DN100 · DN150' },
+          { k: 'WORKING / TEST', v: '16 bar / 25 bar' },
+          { k: 'BODY', v: 'Ductile iron / cast steel' },
+          { k: 'ALARM', v: 'Gong + pressure switch' }
+        ], img: 'img/wetalarmvalve.jpg' }
       ],
       hose: [
         { code: 'HH—01', anchor: 'hosereel', name: 'Hose Reels', desc: 'First-aid firefighting reels for immediate response — 25 mm × 30 m braided hose, 12/16 bar operating pressure.', img: 'img/hosereels.jpeg' },
         { code: 'HH—02', anchor: 'hosepipe', name: 'Fire Hose Pipes', desc: 'ISI marked, UL listed rubber-lined hose to IS 636/1988 Type A — 15 m and 30 m lengths.', img: 'img/hosepipe.jpeg' },
         { code: 'HH—03', anchor: 'hosebox', name: 'Hose Boxes & Branch Pipes', desc: 'CRCA / FRP hydrant-point cabinets and ISI marked branch pipes in SS, aluminium or gun metal.', img: 'img/hoseboxdoubledoor.jpeg' }
+      ],
+      suppression: [
+        { code: 'SP—01', anchor: 'dropper', name: 'Flexible Sprinkler Droppers', desc: 'Braided or unbraided AISI 304 stainless steel droppers for fast sprinkler positioning in false ceilings.', specs: [
+          { k: 'LENGTHS', v: '700 · 1000 · 1200 · 1500 mm' },
+          { k: 'WORKING PRESSURE', v: '16 bar' },
+          { k: 'CONNECTION', v: '½" NPT' },
+          { k: 'K-FACTOR', v: 'K80' }
+        ], img: 'img/flexibledropper.jpg' },
+        { code: 'SP—02', anchor: 'aerosol', name: 'Thermal Aerosol Fire Extinguishers', desc: 'Automatic hot-aerosol devices for electrical panels and enclosed spaces — no pipework needed.', specs: [
+          { k: 'ACTIVATION', v: 'Thermal / electric / mechanical' },
+          { k: 'AGENT', v: '10 g – 300 g' },
+          { k: 'FIRE CLASSES', v: 'A, B, C & E' },
+          { k: 'SHELF LIFE', v: '10 years' }
+        ], img: 'img/thermalaerosol.jpg' }
       ]
     };
   }

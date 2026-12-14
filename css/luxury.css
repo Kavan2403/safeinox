@@ -214,7 +214,8 @@ summary:focus-visible {
   }
 
   [data-screen-label="Fire pumps"] > div[style*="grid-template-columns:1fr 1fr"],
-  [data-screen-label="Valves"] > div[style*="grid-template-columns:1fr 1fr"] {
+  [data-screen-label="Valves"] > div[style*="grid-template-columns:1fr 1fr"],
+  [data-screen-label="Suppression"] > div[style*="grid-template-columns:1fr 1fr"] {
     grid-template-columns: 1fr !important;
   }
 
@@ -331,9 +332,15 @@ summary:focus-visible {
   }
 
   #diesel [style*="position:sticky"],
-  #valves [style*="position:sticky"] {
+  #valves [style*="position:sticky"],
+  .ds-media {
     position: relative !important;
     top: auto !important;
+  }
+
+  .ds-split {
+    gap: 32px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
   }
 
   [data-screen-label="CTA"] > div:last-child,
@@ -417,6 +424,7 @@ summary:focus-visible {
   [data-screen-label="Segments"] > div[style*="grid-template-columns"],
   [data-screen-label="Fire pumps"] > div[style*="grid-template-columns"],
   [data-screen-label="Valves"] > div[style*="grid-template-columns"],
+  [data-screen-label="Suppression"] > div[style*="grid-template-columns"],
   [data-screen-label="Hose and hydrant"] > div[style*="grid-template-columns"],
   [data-screen-label="Sprinkler datasheet"] > div[style*="grid-template-columns"],
   [data-screen-label="Hose reel datasheet"] > div[style*="grid-template-columns"],
@@ -497,12 +505,14 @@ summary:focus-visible {
   }
 
   [data-screen-label="Fire pumps"] > div[style*="grid-template-columns"] > div,
-  [data-screen-label="Valves"] > div[style*="grid-template-columns"] > div {
+  [data-screen-label="Valves"] > div[style*="grid-template-columns"] > div,
+  [data-screen-label="Suppression"] > div[style*="grid-template-columns"] > div {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
   [data-screen-label="Fire pumps"] > div[style*="grid-template-columns"] > div > div:first-child,
-  [data-screen-label="Valves"] > div[style*="grid-template-columns"] > div > div:first-child {
+  [data-screen-label="Valves"] > div[style*="grid-template-columns"] > div > div:first-child,
+  [data-screen-label="Suppression"] > div[style*="grid-template-columns"] > div > div:first-child {
     border-bottom: 1px dashed var(--line) !important;
     border-right: 0 !important;
     min-height: 220px;
