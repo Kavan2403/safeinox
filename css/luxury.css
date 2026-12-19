@@ -199,6 +199,18 @@ summary:focus-visible {
   scroll-margin-top: 88px;
 }
 
+/* An odd last pump card fills the row instead of leaving an empty grey cell. */
+@media (min-width: 1181px) {
+  [data-screen-label="Fire pumps"] > div[style*="grid-template-columns"] > div:last-child:nth-child(odd) {
+    grid-column: 1 / -1;
+    grid-template-columns: 1fr 1fr !important;
+  }
+
+  [data-screen-label="Fire pumps"] > div[style*="grid-template-columns"] > div:last-child:nth-child(odd) img {
+    max-height: 250px !important;
+  }
+}
+
 /* [style*=] selectors must use the browser's serialised form: a space after
    every colon, semicolon and comma ("repeat(4, 1fr)", "left: 0px"). */
 @media (max-width: 1180px) {
