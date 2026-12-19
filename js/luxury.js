@@ -85,10 +85,9 @@
     if (event.key === "Escape") closeMenu(true);
   });
 
-  if (!enhanceNavigation()) {
-    const observer = new MutationObserver(() => {
-      if (enhanceNavigation()) observer.disconnect();
-    });
-    observer.observe(document.documentElement, { childList: true, subtree: true });
-  }
+  // Keep watching: the page runtime replaces the template nav when it renders,
+  // which would otherwise discard the menu button added here.
+  enhanceNavigation();
+  new MutationObserver(enhanceNavigation)
+    .observe(document.documentElement, { childList: true, subtree: true });
 })();

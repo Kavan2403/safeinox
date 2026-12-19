@@ -199,6 +199,8 @@ summary:focus-visible {
   scroll-margin-top: 88px;
 }
 
+/* [style*=] selectors must use the browser's serialised form: a space after
+   every colon, semicolon and comma ("repeat(4, 1fr)", "left: 0px"). */
 @media (max-width: 1180px) {
   .site-nav {
     padding-left: 28px !important;
@@ -213,9 +215,9 @@ summary:focus-visible {
     grid-template-columns: 330px minmax(0, 1fr) !important;
   }
 
-  [data-screen-label="Fire pumps"] > div[style*="grid-template-columns:1fr 1fr"],
-  [data-screen-label="Valves"] > div[style*="grid-template-columns:1fr 1fr"],
-  [data-screen-label="Suppression"] > div[style*="grid-template-columns:1fr 1fr"] {
+  [data-screen-label="Fire pumps"] > div[style*="grid-template-columns: 1fr 1fr"],
+  [data-screen-label="Valves"] > div[style*="grid-template-columns: 1fr 1fr"],
+  [data-screen-label="Suppression"] > div[style*="grid-template-columns: 1fr 1fr"] {
     grid-template-columns: 1fr !important;
   }
 
@@ -223,17 +225,17 @@ summary:focus-visible {
     grid-template-columns: minmax(0, 1fr) minmax(390px, 0.78fr) !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:640px;height:640px"] {
+  [data-screen-label="Hero"] [style*="width: 640px; height: 640px"] {
     height: 520px !important;
     width: 520px !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:520px;height:520px"] {
+  [data-screen-label="Hero"] [style*="width: 520px; height: 520px"] {
     height: 440px !important;
     width: 440px !important;
   }
 
-  [data-screen-label="Hero"] [style*="height:238px"] {
+  [data-screen-label="Hero"] [style*="height: 238px"] {
     height: 200px !important;
   }
 }
@@ -282,7 +284,7 @@ summary:focus-visible {
     padding-top: 132px !important;
   }
 
-  [data-screen-label="Hero"] [style*="min-height:600px"] {
+  [data-screen-label="Hero"] [style*="min-height: 600px"] {
     min-height: 520px !important;
   }
 
@@ -297,7 +299,7 @@ summary:focus-visible {
     top: auto !important;
   }
 
-  [data-screen-label="Stats"][style*="repeat(4,1fr)"] {
+  [data-screen-label="Stats"][style*="repeat(4, 1fr)"] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
@@ -315,7 +317,7 @@ summary:focus-visible {
     grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
   }
 
-  [data-screen-label="Process"] > div[style*="repeat(4,1fr)"] {
+  [data-screen-label="Process"] > div[style*="repeat(4, 1fr)"] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
@@ -323,7 +325,7 @@ summary:focus-visible {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
-  [data-screen-label="Hose and hydrant"] > div[style*="repeat(3,1fr)"] {
+  [data-screen-label="Hose and hydrant"] > div[style*="repeat(3, 1fr)"] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
@@ -338,8 +340,15 @@ summary:focus-visible {
     min-height: 280px;
   }
 
-  #diesel [style*="position:sticky"],
-  #valves [style*="position:sticky"],
+  /* Last card fills the row instead of leaving an empty grey cell */
+  [data-screen-label="Hose and hydrant"] > div[style*="repeat(3, 1fr)"] > div:last-child,
+  #cc-pump > div[style*="grid-template-columns"] > div:last-child,
+  #lb-pump > div[style*="grid-template-columns"] > div:last-child {
+    grid-column: 1 / -1;
+  }
+
+  #diesel [style*="position: sticky"],
+  #valves [style*="position: sticky"],
   .ds-media {
     position: relative !important;
     top: auto !important;
@@ -350,13 +359,20 @@ summary:focus-visible {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
+  [data-screen-label="Contact"] > div[style*="grid-template-columns: 1.2fr"] {
+    gap: 44px !important;
+    grid-template-columns: minmax(0, 1fr) !important;
+  }
+
   [data-screen-label="CTA"] > div:last-child,
+  [data-screen-label="Contact"] > div:last-child,
   [data-screen-label="Footer"] > div:last-child {
     flex-wrap: wrap !important;
+    gap: 12px 40px !important;
   }
 
   [data-screen-label="Footer"][style*="grid-template-columns"],
-  [data-screen-label="Contact"] > div[style*="grid-template-columns:1.4fr"] {
+  [data-screen-label="Contact"] > div[style*="grid-template-columns: 1.4fr"] {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 }
@@ -401,20 +417,42 @@ summary:focus-visible {
     font-size: min(11vw, 52px) !important;
   }
 
-  [data-screen-label] [style*="font-size:54px"],
-  [data-screen-label] [style*="font-size:52px"],
-  [data-screen-label] [style*="font-size:46px"] {
-    font-size: clamp(32px, 9vw, 44px) !important;
+  [data-screen-label] [style*="font-size: 54px"],
+  [data-screen-label] [style*="font-size: 52px"],
+  [data-screen-label] [style*="font-size: 46px"] {
+    font-size: clamp(24px, 8vw, 44px) !important;
   }
 
-  [data-screen-label] [style*="font-size:38px"] {
+  [data-screen-label] [style*="font-size: 38px"] {
     font-size: clamp(29px, 8vw, 38px) !important;
   }
 
-  [data-screen-label][style*="padding:100px 56px"],
-  [data-screen-label][style*="padding:90px 56px"],
-  [data-screen-label][style*="padding:80px 56px"] {
+  [data-screen-label][style*="padding: 100px 56px"],
+  [data-screen-label][style*="padding: 90px 56px"],
+  [data-screen-label="Story"] > div[style*="padding"],
+  [data-screen-label="Quality"] > div[style*="padding"] {
     padding: 64px 22px !important;
+  }
+
+  [data-screen-label="Quality"] > div[style*="padding: 60px 56px"] {
+    padding-top: 0 !important;
+  }
+
+  /* Keep list numbers and letters a fixed width so the names line up */
+  [data-screen-label="Segments"] [style*="width: 28px"],
+  [data-screen-label="Quality"] [style*="width: 24px"] {
+    flex: none;
+  }
+
+  /* Numbered section headings */
+  [data-screen-label] > div[style*="align-items: baseline; gap: 24px"] {
+    gap: 12px !important;
+  }
+
+  [data-screen-label="Segments"] > div[style*="justify-content: space-between"] {
+    align-items: flex-start !important;
+    flex-direction: column !important;
+    gap: 20px !important;
   }
 
   [data-screen-label="CTA"] {
@@ -444,55 +482,73 @@ summary:focus-visible {
     grid-column: auto;
   }
 
-  [data-screen-label="Stats"][style*="repeat(4,1fr)"],
-  [data-screen-label="Process"] > div[style*="repeat(4,1fr)"],
+  [data-screen-label="Stats"][style*="repeat(4, 1fr)"],
+  [data-screen-label="Process"] > div[style*="repeat(4, 1fr)"],
   .team-grid,
-  [data-screen-label="Contact"] > div[style*="grid-template-columns:1.4fr"],
+  [data-screen-label="Contact"] > div[style*="grid-template-columns: 1.4fr"],
   [data-screen-label="Footer"][style*="grid-template-columns"] {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
-  [data-screen-label="Contact"] > div[style*="grid-template-columns:1.4fr"] {
+  [data-screen-label="Contact"] > div[style*="grid-template-columns: 1.4fr"] {
     padding: 38px 22px !important;
+  }
+
+  [data-screen-label="Contact"] > div[style*="grid-template-columns: 1.2fr"] {
+    padding: 64px 22px 52px !important;
+  }
+
+  [data-screen-label="Contact"] > div:last-child {
+    padding: 20px 22px !important;
+  }
+
+  [data-screen-label="Footer"] {
+    padding: 44px 22px !important;
+  }
+
+  [data-screen-label="Contact"] [style*="font-size: clamp(52px"] {
+    font-size: min(10vw, 52px) !important;
   }
 
   #clients > div:last-child {
     grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
   }
 
-  [data-screen-label="Hero"] [style*="min-height:600px"] {
+  [data-screen-label="Hero"] [style*="min-height: 600px"] {
     min-height: 430px !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:640px;height:640px"] {
+  [data-screen-label="Hero"] [style*="width: 640px; height: 640px"] {
     height: 410px !important;
     width: 410px !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:520px;height:520px"] {
+  [data-screen-label="Hero"] [style*="width: 520px; height: 520px"] {
     height: 350px !important;
     width: 350px !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:470px"] {
+  [data-screen-label="Hero"] [style*="width: 470px"] {
     height: 320px !important;
     width: min(320px, 88vw) !important;
   }
 
-  [data-screen-label="Hero"] [style*="height:238px"] {
+  [data-screen-label="Hero"] [style*="height: 238px"] {
     height: 155px !important;
   }
 
-  [data-screen-label="Hero"] [style*="bottom:56px;left:0"] {
+  [data-screen-label="Hero"] [style*="bottom: 56px; left: 0px"] {
     bottom: 34px !important;
     gap: 14px !important;
-    left: 50% !important;
+    justify-content: space-between;
+    left: 0 !important;
+    margin: 0 auto;
+    max-width: 390px;
     padding: 13px 15px !important;
-    transform: translateX(-50%);
-    width: min(94vw, 390px);
+    right: 0 !important;
   }
 
-  [data-screen-label="Hero"] [style*="bottom:170px;right:22px"] {
+  [data-screen-label="Hero"] [style*="bottom: 170px; right: 22px"] {
     bottom: 140px !important;
     right: 0 !important;
   }
@@ -536,9 +592,15 @@ summary:focus-visible {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
-  [data-screen-label="CTA"] [style*="display:flex;gap:16px"],
-  [data-screen-label="Contact"] [style*="display:flex;gap:14px"] {
+  [data-screen-label="CTA"] [style*="display: flex; gap: 16px"],
+  [data-screen-label="Contact"] [style*="display: flex; gap: 16px"],
+  [data-screen-label="Story"] [style*="display: flex; gap: 12px"],
+  [data-screen-label="Footer"] [style*="display: flex; gap: 32px"] {
     flex-wrap: wrap !important;
+  }
+
+  [data-screen-label="CTA"] [style*="font-size: clamp(36px"] {
+    font-size: min(9.4vw, 44px) !important;
   }
 
   [data-screen-label="CTA"] a,
@@ -548,38 +610,53 @@ summary:focus-visible {
 }
 
 @media (max-width: 480px) {
-  [data-screen-label="Hero"] [style*="top:64px;right:6px"],
-  [data-screen-label="Hero"] [style*="bottom:170px;right:22px"] {
+  [data-screen-label$="datasheet"] [style*="font-size: clamp(28px"] {
+    font-size: clamp(22px, 7.4vw, 28px) !important;
+  }
+
+  [data-screen-label="Hero"] [style*="top: 64px; right: 6px"] {
+    padding: 9px 13px !important;
+    right: 0 !important;
+    top: 8px !important;
+  }
+
+  [data-screen-label="Hero"] [style*="bottom: 170px; right: 22px"] {
     display: none !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:640px;height:640px"] {
+  [data-screen-label="Hero"] [style*="width: 640px; height: 640px"] {
     height: 360px !important;
     width: 360px !important;
   }
 
-  [data-screen-label="Hero"] [style*="width:520px;height:520px"] {
+  [data-screen-label="Hero"] [style*="width: 520px; height: 520px"] {
     height: 310px !important;
     width: 310px !important;
   }
 
-  [data-screen-label="Hero"] [style*="bottom:56px;left:0"] {
+  [data-screen-label="Hero"] [style*="bottom: 56px; left: 0px"] {
     font-size: 12px !important;
   }
 
-  [data-screen-label="Hero"] [style*="bottom:56px;left:0"] > span {
+  [data-screen-label="Hero"] [style*="bottom: 56px; left: 0px"] > span {
     min-width: 0 !important;
   }
 
-  [data-screen-label="Stats"][style*="repeat(4,1fr)"] {
+  [data-screen-label="Stats"][style*="repeat(4, 1fr)"] {
     grid-template-columns: minmax(0, 1fr) !important;
+  }
+
+  [data-screen-label="Stats"] > div {
+    border-bottom: 1px solid var(--line);
+    border-right: 0 !important;
+    padding: 26px 22px !important;
   }
 
   #clients > div:last-child {
     grid-template-columns: minmax(0, 1fr) !important;
   }
 
-  [data-screen-label="Contact details and form"] [style*="font-size:24px"] {
+  [data-screen-label="Contact details and form"] [style*="font-size: 24px"] {
     font-size: 19px !important;
     overflow-wrap: anywhere;
   }
