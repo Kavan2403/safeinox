@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-4ZECBXNXH0');
 </script>
+<script defer src="js/lead-tracking.js"></script>
 <title>Contact SafeInox | Request a Fire Safety Quote</title>
 <meta name="description" content="Contact SafeInox in Ahmedabad for fire pumps, sprinklers, valves, hydrant accessories, technical guidance and project quotations.">
 <meta name="theme-color" content="#f4f1ea">
@@ -212,6 +213,7 @@ class Component extends DCLogic {
           'Product: ' + (s.product || 'Not specified') + '\n\n' +
           s.msg
         );
+        if (window.trackLead) window.trackLead('enquiry_message_prepared');
         window.location.href = 'mailto:info@safeinox.com?subject=' + subject + '&body=' + body;
         this.setState({ sent: true });
       }

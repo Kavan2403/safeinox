@@ -11,6 +11,7 @@
   gtag('js', new Date());
   gtag('config', 'G-4ZECBXNXH0');
 </script>
+<script defer src="js/lead-tracking.js"></script>
 <title>SafeInox | Fire Pumps &amp; Fire Safety Equipment</title>
 <meta name="description" content="SafeInox manufactures type-tested fire pumps, sprinklers, valves and hydrant accessories in Ahmedabad, serving customers across India.">
 <meta name="theme-color" content="#f4f1ea">
@@ -84,10 +85,11 @@ a:hover{color:inherit}
   <div style="position:relative;flex:1;display:grid;grid-template-columns:1.05fr .95fr;gap:24px;padding:150px 56px 40px;align-items:center">
     <!-- left -->
     <div style="display:flex;flex-direction:column;gap:32px">
-      <div style="display:flex;gap:12px;animation:fadeIn 1s .3s both">
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.2em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 14px;background:rgba(255,255,255,.55)">ISO 9001:2015</span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.2em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 14px;background:rgba(255,255,255,.55)">CE CERTIFIED</span>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.2em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 14px;background:rgba(255,255,255,.55)">AHMEDABAD</span>
+      <div style="display:flex;flex-wrap:wrap;gap:10px;animation:fadeIn 1s .3s both">
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 12px;white-space:nowrap;background:rgba(255,255,255,.55)">ISO 9001:2015</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 12px;white-space:nowrap;background:rgba(255,255,255,.55)">CE CERTIFIED</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 12px;white-space:nowrap;background:rgba(255,255,255,.55)">UL MARK CERTIFIED PRODUCTS</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11.5px;letter-spacing:.12em;color:rgba(23,24,26,.55);border:1px solid rgba(23,24,26,.2);padding:8px 12px;white-space:nowrap;background:rgba(255,255,255,.55)">AHMEDABAD</span>
       </div>
       <div role="heading" aria-level="1" style="font-weight:900;font-stretch:125%;font-size:clamp(58px,6.4vw,100px);line-height:.94;letter-spacing:-.01em;text-transform:uppercase">
         <div style="overflow:hidden;padding-bottom:.05em"><div style="animation:lineUp 1s .15s cubic-bezier(.2,.8,.2,1) both">Engineered</div></div>
@@ -156,11 +158,11 @@ a:hover{color:inherit}
         <div style="position:absolute;left:50%;top:50%;width:14px;height:14px;margin:-7px 0 0 -7px;border-radius:50%;background:#17181a;border:3px solid #e63c10"></div>
       </div>
       <!-- cycle dots -->
-      <div style="position:absolute;bottom:6px;left:50%;transform:translateX(-50%);display:flex;gap:10px;align-items:center">
+      <div style="position:absolute;bottom:6px;left:50%;transform:translateX(-50%);display:flex;gap:6px;align-items:center">
         <sc-for list="{{ stageDots }}" as="d" hint-placeholder-count="0">
-          <span onClick="{{ d.go }}" style="width:28px;height:4px;background:{{ d.bg }};cursor:pointer;transition:background .3s"></span>
+          <span onClick="{{ d.go }}" style="flex:none;width:16px;height:4px;background:{{ d.bg }};cursor:pointer;transition:background .3s"></span>
         </sc-for>
-        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:rgba(23,24,26,.5);margin-left:10px">{{ curCount }}</span>
+        <span style="font-family:'IBM Plex Mono',monospace;font-size:11px;letter-spacing:.14em;color:rgba(23,24,26,.5);margin-left:8px;white-space:nowrap">{{ curCount }}</span>
       </div>
       <!-- annotation: model -->
       <div style="position:absolute;top:64px;right:6px;background:#fff;border:1px solid rgba(23,24,26,.1);box-shadow:0 16px 40px rgba(23,24,26,.12);padding:14px 18px;display:flex;flex-direction:column;gap:3px;animation:floatY2 9s 1s ease-in-out infinite">
@@ -477,7 +479,11 @@ class Component extends DCLogic {
       { name: 'Multistage Multi-outlet', img: 'img/multistagemultioutlet.jpeg', specs: [{ k: 'FLOW', v: '300 M³/H' }, { k: 'HEAD', v: '220 M' }, { k: 'OUTLETS', v: 'MULTIPLE' }] },
       { name: 'Diesel Engine Driven', img: 'img/dieselEnginedrivenfirepump.jpeg', specs: [{ k: 'FLOW', v: '2880 LPM' }, { k: 'HEAD', v: '200 M' }, { k: 'START', v: '24 V DC' }] },
       { name: 'Jockey Pump', img: 'img/jockeypump.jpg', specs: [{ k: 'FLOW', v: '200 LPM' }, { k: 'HEAD', v: '140 M' }, { k: 'TYPE', v: 'VERTICAL' }] },
-      { name: 'Split Casing Pump', img: 'img/splitcasingpump.jpg', specs: [{ k: 'FLOW', v: '2500 M³/H' }, { k: 'HEAD', v: '200 M' }, { k: 'SPEED', v: '1450/2900' }] }
+      { name: 'Split Casing Pump', img: 'img/splitcasingpump.jpg', specs: [{ k: 'FLOW', v: '2500 M³/H' }, { k: 'HEAD', v: '200 M' }, { k: 'SPEED', v: '1450/2900' }] },
+      { name: 'Deluge Valve', img: 'img/delugevalve.jpg', specs: [{ k: 'SIZE', v: 'DN80–150' }, { k: 'PRESSURE', v: '16 BAR' }, { k: 'TEST', v: '25 BAR' }] },
+      { name: 'Wet Alarm Valve', img: 'img/wetalarmvalve.jpg', specs: [{ k: 'SIZE', v: 'DN80–150' }, { k: 'PRESSURE', v: '16 BAR' }, { k: 'TEST', v: '25 BAR' }] },
+      { name: 'Flexible Sprinkler Dropper', img: 'img/flexibledropper.jpg', specs: [{ k: 'TUBE', v: 'SS 304' }, { k: 'PRESSURE', v: '16 BAR' }, { k: 'K-FACTOR', v: 'K80' }] },
+      { name: 'Thermal Aerosol', img: 'img/thermalaerosol.jpg', specs: [{ k: 'AGENT', v: '10–300 G' }, { k: 'CLASS', v: 'A B C E' }, { k: 'LIFE', v: '10 YEARS' }] }
     ];
   }
 
@@ -600,8 +606,8 @@ class Component extends DCLogic {
       stageImages: els,
       curName: ST[cur].name,
       curSpecs: ST[cur].specs,
-      needleDeg: (cur * 72 - 144) + 'deg',
-      curCount: '0' + (cur + 1) + ' / 0' + ST.length,
+      needleDeg: (cur * 288 / (ST.length - 1) - 144) + 'deg',
+      curCount: String(cur + 1).padStart(2, '0') + ' / ' + String(ST.length).padStart(2, '0'),
       stageDots: ST.map((_, i) => ({ go: () => this.goStage(i), bg: i === cur ? '#ff4d00' : 'rgba(23,24,26,.22)' })),
       ready: true,
       progressRef: this.progressRef,
